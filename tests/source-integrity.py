@@ -1,0 +1,32 @@
+"""Offline source/data regression checks. No network access or personal-record output."""
+import csv,json
+from pathlib import Path
+repo=Path(__file__).resolve().parents[1];d=json.loads((repo/'master_family.json').read_text())
+p={x['id']:x for x in d['people']};r=d['relationships']
+assert len(p)==len(d['people'])
+assert len({(x['from'],x['to'],x['type']) for x in r})==len(r)
+assert all(x['from'] in p and x['to'] in p and x['from']!=x['to'] and x['confidence'] in {'documented','secondary','clear','tentative'} for x in r)
+with (repo/'people.csv').open(encoding='utf-8-sig',newline='') as f:
+ rows=list(csv.DictReader(f));assert len(rows)==len(p) and {x['id'] for x in rows}==set(p)
+ for x in rows:
+  for k,v in x.items():assert v==('; '.join(p[x['id']].get(k,[])) if k in ['aliases','notes','sources'] else p[x['id']].get(k,''))
+with (repo/'relationships.csv').open(encoding='utf-8-sig',newline='') as f:assert list(csv.DictReader(f))==r
+assert len(list((repo/'photos').glob('*.jpg')))==7
+elder={'patrick_egan_ireland_1869','mary_egan_ireland_1870','william_egan_ireland_1872','john_egan_ireland_1874','catherine_egan_ireland_1876','ellen_egan_ireland_1878','jeremiah_egan_ireland_1880','margaret_egan_ireland_1882','denis_egan_coilbwee','hanora_egan_ireland_1889'}
+def children(pid,confidence=None):
+ return {x['to'] for x in r if x['from']==pid and x['type']=='parent' and (confidence is None or x['confidence']==confidence)}
+for pid in ('john_egan_coilbwee_elder','ellen_dee_egan'):assert children(pid,'documented')==elder
+siblings={'john_egan_coilbee_1918','ellen_egan_coilbee_1920','patrick_egan_coilbee_1922','michael_francis_egan_coilbee_1923'}
+for pid in ('denis_egan_coilbwee','margaret_daly_egan'):assert siblings<=children(pid,'documented')
+for x in siblings:assert any('record_id=cibi-' in u and 'civil birth' in d['source_catalog'].get(u,{}).get('label','') for u in p[x]['sources'])
+assert p['patrick_egan_coilbee_1922']['death']=='1922' and any('4390318.pdf' in x for x in p['patrick_egan_coilbee_1922']['sources'])
+assert 'william_egan_coilbee_1926' in children('denis_egan_coilbwee','documented')
+assert 'william_egan_coilbee_1926' in children('margaret_daly_egan','tentative')
+dalys={'patrick_daly_coolnaleen_1888','john_daly_coolnaleen_1890','timothy_daly_coolnaleen_1893','mary_daly_coolnaleen_1895','cornelius_daly_coolnaleen_1907','bridget_daly_coolnaleen_1909'}
+assert dalys|{'michael_daly_coolnaleen_1900','margaret_daly_egan'}<=children('michael_daly_coolnaleen','documented')
+assert dalys<=children('mary_murphy_daly','tentative')
+assert {'michael_daly_coolnaleen_1900','margaret_daly_egan'}<=children('mary_murphy_daly','documented')
+assert p['mary_murphy_daly']['death']=='1934'
+assert sum(x['type']=='possible_same_person' and {x['from'],x['to']}=={'john_egan_ireland_1874','john_egan'} and x['confidence']=='tentative' for x in r)==1
+assert not children('john_egan_ireland_1874')
+print(f'Source integrity PASS: {len(p)} unique people, {len(r)} unique links; CSV parity, documented births, census/biological uncertainty, unmerged identity.')

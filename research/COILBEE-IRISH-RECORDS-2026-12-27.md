@@ -91,6 +91,39 @@ Excluded original birth candidates: [Mary Egan 1888](https://www.irishgenealogy.
 
 Do not infer a US-to-Ireland identity or the parentage in R08 from these indexes.
 
+## Denis and Margaret: Mary Patricia’s older siblings
+
+The original 1926 census (18 April, schedule 143) recorded five children born alive and four in the Coilbee household. Four civil births from 1918–23 and a 1922 infant death explain the missing fifth birth. Mary Patricia was born later, in 1937 per obituary; the full sibling total is unresolved.
+
+| Child | Original record | Source |
+| --- | --- | --- |
+| John Egan | 15 October 1918, Coilbee, birth row 326; Denis Egan (labourer), Margaret formerly Daly. | [GRO 1538271](https://www.irishgenealogy.ie/view/?record_id=cibi-1538271) · [original](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1918/01260/1523277.pdf) |
+| Ellen Egan | 14 March 1920, Coilbee, birth row 123; Denis Egan (labourer), Margaret formerly Daly. | [GRO 1737708](https://www.irishgenealogy.ie/view/?record_id=cibi-1737708) · [original](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1920/01220/1507753.pdf) |
+| Patrick Egan | 12 February 1922, Coilbee, birth row 45; Denis Egan (labourer), Margaret formerly Daly. | [GRO 1817578](https://www.irishgenealogy.ie/view/?record_id=cibi-1817578) · [original](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1922/01158/1483634.pdf) |
+| Michael Francis Egan | 27 July 1923, Coilbee, birth row 303; Denis Egan (labourer), Margaret formerly Daly. | [GRO 2025375](https://www.irishgenealogy.ie/view/?record_id=cibi-2025375) · [original](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1923/01124/1470812.pdf) |
+| Patrick (death) | 13 April 1922, Coilbee, age 2 months, entry 413; Margaret mother, informant. | [original death](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1922/05070/4390318.pdf) |
+| William | Under one at April 1926, recorded son of head Denis. Exact birth and biological maternity unverified. | [1926 census](https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188) · [original form](https://nationalarchives.ie/collections/search-the-1926-census/view-1926-pdf/?doc=Kylebwee_2360_0010_0003_0_00005.pdf) |
+
+Later leads only: [2010 local report](https://newtownsandes.jimdofree.com/deaths2010/) on Mickey Egan of Coilbee (age86, burial February3 2010 at St Michael’s) mentions brothers Jeremiah and Billy. Age agrees with Michael Francis’s birth but identity unproved. Neither Jeremiah parentage nor Billy identity inferred.
+
+## Coolnaleen: Michael Daly and Mary Murphy’s eight census children
+
+[1901 census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901) records six children, and [1911 census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911) records four, of whom Margaret and Michael appear in both. The eight distinct names match the mother’s report of eight children born and surviving in 1911. Census parent/household statements are distinguished from biological proof.
+
+- Patrick Daly (Coolnaleen census child): 13 in the 1901 census. Approximate birth c. 1887–88; exact birth unverified. [Census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901).
+- John Daly (Coolnaleen census child): 11 in the 1901 census. Approximate birth c. 1889–90; exact birth unverified. [Census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901).
+- Timothy Daly (Coolnaleen census child): 8 in the 1901 census. Approximate birth c. 1892–93; exact birth unverified. [Census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901).
+- Mary Daly (Coolnaleen census child): 6 in the 1901 census. Approximate birth c. 1894–95; exact birth unverified. [Census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901).
+- Michael Daly (Coolnaleen 1900): infant in 1901 and 11 in 1911. Original civil birth reviewed: [GRO 35999](https://www.irishgenealogy.ie/view/?record_id=cibi-35999), [register](https://www.irishgenealogy.ie/files/civil/birth_returns/births_1900/01990/1766185.pdf), 11 May 1900, Coolnaleen, entry209, Michael Daly labourer and Mary Murphy; father registered May14. [Census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911).
+- Cornelius Daly (Coolnaleen census child): 4 in the 1911 census. Approximate birth c. 1906–07; exact birth unverified. [Census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911).
+- Bridget Daly (Coolnaleen census child): 2 in the 1911 census. Approximate birth c. 1908–09; exact birth unverified. [Census](https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911).
+
+Margaret’s mother Mary Daly died 26 December 1934, Coilbee, age68, married wife of labourer; Margaret Egan, daughter, present and informant. Entry457, registered December29. [GRO 1847403](https://www.irishgenealogy.ie/view/?record_id=cide-1847403) · [original](https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1934/04832/4302599.pdf). Strong corroboration of documented maternal link.
+
+## Earlier Ballaghadigue landholding lead (not linked)
+
+The 1851 official Griffith’s Valuation identifies Robert Stack occupying map reference 6B at Ballaghadigue, immediate lessor Mrs Catherine Egan, [record 597796](https://griffiths.librariesireland.ie/record/597796), [printed page 101](https://griffiths.librariesireland.ie/page/121111?record=597796). No Egan or Dee occupier listed at [Kylebwee](https://griffiths.librariesireland.ie/place/598268); landless labourers can be absent from valuation lists. No individual or edge created from this lead. A [local genealogy article](https://langangeorgedotcom2.wordpress.com/?archives-list=1) reports William Egan and Margaret Egan as baptism sponsors of William Connor, born 9 December 1868 to William Connor and Mary Culhane of Ballaghadigue. It may be another William; verify the original Listowel parish register before connecting either sponsor.
+
 ## Next searches
 
 1. Find original birth/baptism records for Michael Daly (c. 1866) and Mary Murphy (c. 1868), using parents named in the 1888 marriage. Seek older parish records for William Egan, John Dee, Patrick Daly and John Murphy by place and family.

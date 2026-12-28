@@ -1398,7 +1398,8 @@
         "https://www.logainm.ie/en/23904"
       ],
       "notes": [
-        "Born 14 December 1937 in Listowel; died 21 December 2026 in Pennsylvania, per her funeral home notice. Parents Denis Egan and Margaret Daly; husband Edward Philip Jacob and marriage in 1958 per the same notice. This is secondary evidence; 1937 Irish birth record has not been obtained."
+        "Born 14 December 1937 in Listowel; died 21 December 2026 in Pennsylvania, per her funeral home notice. Parents Denis Egan and Margaret Daly; husband Edward Philip Jacob and marriage in 1958 per the same notice. This is secondary evidence; 1937 Irish birth record has not been obtained.",
+        "Four older siblings (John, Ellen, Patrick, Michael Francis) documented in original birth registers; William appears as household child in 1926 census. Patrick died in infancy in 1922. Mary Patricia’s obituary describes her as last surviving sibling; exact sibling total remains unresolved."
       ],
       "aliases": [
         "Mary Pat Egan",
@@ -1808,11 +1809,16 @@
         "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911",
         "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188",
         "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
-        "https://www.irishgenealogy.ie/view/?record_id=cide-2931974"
+        "https://www.irishgenealogy.ie/view/?record_id=cide-2931974",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1538271",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1737708",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1817578",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-2025375"
       ],
       "notes": [
         "Born 19 January 1886 at Bunagara (Bunagarha); birth register entry 304. Parents John Egan and Ellen Dee. Farm labourer, married Margaret Daly at Listowel 6 November 1917, resident Coilbee. 1926 census schedule 143 identifies this couple and their children in Coilbee; age discrepancies remain as recorded in the log.",
-        "Died 14 November 1961, Coilbee, Listowel, entry 388: farm labourer, married, age 76 as reported (75 by 1886 birth register). Wife Margaret Egan was informant and present at death."
+        "Died 14 November 1961, Coilbee, Listowel, entry 388: farm labourer, married, age 76 as reported (75 by 1886 birth register). Wife Margaret Egan was informant and present at death.",
+        "The 1926 original census reports five children born alive, four in the household: John (1918), Ellen (1920), Michael Francis (1923), William (under one). Patrick’s 1922 birth and infant death account for the fifth birth. Mary Patricia born later in 1937; additional siblings remain under research."
       ]
     },
     {
@@ -1849,25 +1855,31 @@
         "https://www.irishgenealogy.ie/view/?record_id=cibi-10728845",
         "https://www.irishgenealogy.ie/view/?record_id=cima-1776459",
         "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
-        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911"
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-35999"
       ],
       "notes": [
-        "Labourer, resident Coolnaleen, age 22 at marriage 29 January 1888 to Mary Murphy. Father Patrick Daly. Age at marriage implies c. 1865–1866 birth; 1901 and 1911 census ages are consistent to about one year. Father of Margaret Daly per her 1897 birth and 1917 marriage. No exact death date established."
+        "Labourer, resident Coolnaleen, age 22 at marriage 29 January 1888 to Mary Murphy. Father Patrick Daly. Age at marriage implies c. 1865–1866 birth; 1901 and 1911 census ages are consistent to about one year. Father of Margaret Daly per her 1897 birth and 1917 marriage. No exact death date established.",
+        "1901 Coolnaleen household 3 lists Patrick, John, Timothy, Mary, Margaret and Michael; 1911 household 7 lists Margaret, Michael, Cornelius and Bridget. Eight distinct children agree with the eight children reported alive in 1911. Margaret and Michael have individual civil birth evidence; other six recorded children require original civil verification."
       ]
     },
     {
       "id": "mary_murphy_daly",
       "name": "Mary Murphy Daly",
       "birth": "c. 1868",
-      "death": "",
+      "death": "1934",
       "sources": [
         "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
         "https://www.irishgenealogy.ie/view/?record_id=cibi-10728845",
         "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
-        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911"
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
+        "https://www.irishgenealogy.ie/view/?record_id=cide-1847403",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-35999"
       ],
       "notes": [
-        "Resident Coolnaleen, age 20 when married Michael Daly 29 January 1888 at Listowel Roman Catholic chapel. Father John Murphy. Mother of Margaret Daly per 1897 civil birth register. Census 1911 records eight children born and surviving. Age at marriage implies c. 1867–1868, no exact birth or death date established."
+        "Resident Coolnaleen, age 20 when married Michael Daly 29 January 1888 at Listowel Roman Catholic chapel. Father John Murphy. Mother of Margaret Daly per 1897 civil birth register. Census 1911 records eight children born and surviving. Age at marriage implies c. 1867–1868, no exact birth date established.",
+        "Original death register entry 457: 26 December 1934 Coilbee, married wife of labourer, age 68; Margaret Egan, daughter, present and informant in Coilbee. Registered 29 December. Age, daughter and place strongly corroborate identity.",
+        "1901 Coolnaleen household 3 lists Patrick, John, Timothy, Mary, Margaret and Michael; 1911 household 7 lists Margaret, Michael, Cornelius and Bridget. Eight distinct children agree with the eight children reported alive in 1911. Margaret and Michael have individual civil birth evidence; other six recorded children require original civil verification."
       ]
     },
     {
@@ -1882,11 +1894,19 @@
         "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
         "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
         "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
-        "https://www.irishgenealogy.ie/view/?record_id=cide-463479"
+        "https://www.irishgenealogy.ie/view/?record_id=cide-463479",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1538271",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1737708",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1817578",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-2025375",
+        "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1922/05070/4390318.pdf",
+        "https://www.irishgenealogy.ie/view/?record_id=cide-1847403"
       ],
       "notes": [
         "Born 2 November 1897, Coolnaleen; civil birth names Michael Daly (labourer) and Mary Murphy. Married Denis Egan on 6 November 1917 in Listowel, ceremony register age 19, resident Knockane. 1926 household record gives age 27y5m; ages vary and civil birth date takes priority. Funeral home obituary identifies her as mother of Mary Patricia.",
-        "Died 6 February 1970, District Hospital Listowel, entry 4; resident Coilbee, retired housewife, widow, age 72, consistent with 2 November 1897 birth."
+        "Died 6 February 1970, District Hospital Listowel, entry 4; resident Coilbee, retired housewife, widow, age 72, consistent with 2 November 1897 birth.",
+        "The 1926 original census reports five children born alive, four in the household: John (1918), Ellen (1920), Michael Francis (1923), William (under one). Patrick’s 1922 birth and infant death account for the fifth birth. Mary Patricia born later in 1937; additional siblings remain under research.",
+        "Her mother Mary Daly’s 1934 original death register names Margaret Egan, daughter, present at death in Coilbee, corroborating civil birth parentage."
       ]
     },
     {
@@ -1997,6 +2017,167 @@
       "aliases": [
         "Norah Egan",
         "Hanora Egan"
+      ]
+    },
+    {
+      "id": "john_egan_coilbee_1918",
+      "name": "John Egan (Coilbee 1918)",
+      "birth": "1918",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1538271",
+        "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188"
+      ],
+      "notes": [
+        "Born 15 October 1918, Coilbee, Listowel; original birth register row 326 names Denis Egan (labourer) and Margaret Egan formerly Daly.",
+        "Enumerated in this family’s Coilbee household in 1926; original schedule 143.",
+        "Later life and precise death date unverified; Mary Patricia’s obituary reports she was the last surviving sibling."
+      ]
+    },
+    {
+      "id": "ellen_egan_coilbee_1920",
+      "name": "Ellen Egan (Coilbee 1920)",
+      "birth": "1920",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1737708",
+        "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188"
+      ],
+      "notes": [
+        "Born 14 March 1920, Coilbee, Listowel; original birth register row 123 names Denis Egan (labourer) and Margaret Egan formerly Daly.",
+        "Enumerated in this family’s Coilbee household in 1926; original schedule 143.",
+        "Later life and precise death date unverified; Mary Patricia’s obituary reports she was the last surviving sibling."
+      ]
+    },
+    {
+      "id": "patrick_egan_coilbee_1922",
+      "name": "Patrick Egan (Coilbee 1922)",
+      "birth": "1922",
+      "death": "1922",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-1817578",
+        "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1922/05070/4390318.pdf"
+      ],
+      "notes": [
+        "Born 12 February 1922, Coilbee, Listowel; original birth register row 45 names Denis Egan (labourer) and Margaret Egan formerly Daly.",
+        "Died 13 April 1922, Coilbee, aged two months, death register entry 413; mother Margaret was informant. Birth registered 10 March 1922. This death explains the fifth reported birth not present in the 1926 household."
+      ]
+    },
+    {
+      "id": "michael_francis_egan_coilbee_1923",
+      "name": "Michael Francis Egan (Coilbee 1923)",
+      "birth": "1923",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-2025375",
+        "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188",
+        "https://newtownsandes.jimdofree.com/deaths2010/"
+      ],
+      "notes": [
+        "Born 27 July 1923, Coilbee, Listowel; original birth register row 303 names Denis Egan (labourer) and Margaret Egan formerly Daly.",
+        "Enumerated in this family’s Coilbee household in 1926; original schedule 143.",
+        "A 2010 local report identifies Mickey Egan of Coilbee, age 86, buried 3 February 2010 at St Michael’s, and mentions brothers Jeremiah and Billy. Exact age and locality make this a strong possible match, not a confirmed identity or civil death registration. Jeremiah’s identity/parentage and Billy’s identity remain unresolved."
+      ]
+    },
+    {
+      "id": "william_egan_coilbee_1926",
+      "name": "William Egan (Coilbee census child)",
+      "birth": "c. 1925–26",
+      "death": "",
+      "sources": [
+        "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188",
+        "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+        "https://newtownsandes.jimdofree.com/deaths2010/"
+      ],
+      "notes": [
+        "Under one year old in original 18 April 1926 Coilbee census schedule 143, recorded as son to Denis, household head. Exact birth registration, birth date and biological maternity to Margaret not independently verified.",
+        "Mary Patricia’s obituary reports she was the last surviving sibling. The 2010 local report’s Billy may be William, but identity and precise death date remain unresolved."
+      ]
+    },
+    {
+      "id": "patrick_daly_coolnaleen_1888",
+      "name": "Patrick Daly (Coolnaleen census child)",
+      "birth": "c. 1887–88",
+      "death": "",
+      "sources": [
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901"
+      ],
+      "notes": [
+        "Enumerated in Coolnaleen household: age 13 in the 1901 census. Recorded as child of household head Michael Daly, with Mary Murphy Daly as wife of head. Birth year estimated from recorded age; exact date and subsequent life unverified. Census household relationships do not separately establish biological maternity."
+      ]
+    },
+    {
+      "id": "john_daly_coolnaleen_1890",
+      "name": "John Daly (Coolnaleen census child)",
+      "birth": "c. 1889–90",
+      "death": "",
+      "sources": [
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901"
+      ],
+      "notes": [
+        "Enumerated in Coolnaleen household: age 11 in the 1901 census. Recorded as child of household head Michael Daly, with Mary Murphy Daly as wife of head. Birth year estimated from recorded age; exact date and subsequent life unverified. Census household relationships do not separately establish biological maternity."
+      ]
+    },
+    {
+      "id": "timothy_daly_coolnaleen_1893",
+      "name": "Timothy Daly (Coolnaleen census child)",
+      "birth": "c. 1892–93",
+      "death": "",
+      "sources": [
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901"
+      ],
+      "notes": [
+        "Enumerated in Coolnaleen household: age 8 in the 1901 census. Recorded as child of household head Michael Daly, with Mary Murphy Daly as wife of head. Birth year estimated from recorded age; exact date and subsequent life unverified. Census household relationships do not separately establish biological maternity."
+      ]
+    },
+    {
+      "id": "mary_daly_coolnaleen_1895",
+      "name": "Mary Daly (Coolnaleen census child)",
+      "birth": "c. 1894–95",
+      "death": "",
+      "sources": [
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901"
+      ],
+      "notes": [
+        "Enumerated in Coolnaleen household: age 6 in the 1901 census. Recorded as child of household head Michael Daly, with Mary Murphy Daly as wife of head. Birth year estimated from recorded age; exact date and subsequent life unverified. Census household relationships do not separately establish biological maternity."
+      ]
+    },
+    {
+      "id": "michael_daly_coolnaleen_1900",
+      "name": "Michael Daly (Coolnaleen 1900)",
+      "birth": "1900",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-35999",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911"
+      ],
+      "notes": [
+        "Born 11 May 1900 at Coolnaleen, entry 209. Father Michael Daly labourer and mother Mary Daly formerly Murphy; father registered the birth 14 May. Census ages differ slightly from the documented birth. Later life unverified."
+      ]
+    },
+    {
+      "id": "cornelius_daly_coolnaleen_1907",
+      "name": "Cornelius Daly (Coolnaleen census child)",
+      "birth": "c. 1906–07",
+      "death": "",
+      "sources": [
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911"
+      ],
+      "notes": [
+        "Enumerated in Coolnaleen household: age 4 in the 1911 census. Recorded as child of household head Michael Daly, with Mary Murphy Daly as wife of head. Birth year estimated from recorded age; exact date and subsequent life unverified. Census household relationships do not separately establish biological maternity."
+      ]
+    },
+    {
+      "id": "bridget_daly_coolnaleen_1909",
+      "name": "Bridget Daly (Coolnaleen census child)",
+      "birth": "c. 1908–09",
+      "death": "",
+      "sources": [
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911"
+      ],
+      "notes": [
+        "Enumerated in Coolnaleen household: age 2 in the 1911 census. Recorded as child of household head Michael Daly, with Mary Murphy Daly as wife of head. Birth year estimated from recorded age; exact date and subsequent life unverified. Census household relationships do not separately establish biological maternity."
       ]
     }
   ],
@@ -3880,6 +4061,198 @@
       "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-11795674",
       "confidence": "documented",
       "note": "Mother named in original civil birth register, formerly Dee."
+    },
+    {
+      "from": "denis_egan_coilbwee",
+      "to": "john_egan_coilbee_1918",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-1538271",
+      "confidence": "documented",
+      "note": "Father directly named on original civil birth register."
+    },
+    {
+      "from": "margaret_daly_egan",
+      "to": "john_egan_coilbee_1918",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-1538271",
+      "confidence": "documented",
+      "note": "Mother directly named on original civil birth register, formerly Daly."
+    },
+    {
+      "from": "denis_egan_coilbwee",
+      "to": "ellen_egan_coilbee_1920",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-1737708",
+      "confidence": "documented",
+      "note": "Father directly named on original civil birth register."
+    },
+    {
+      "from": "margaret_daly_egan",
+      "to": "ellen_egan_coilbee_1920",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-1737708",
+      "confidence": "documented",
+      "note": "Mother directly named on original civil birth register, formerly Daly."
+    },
+    {
+      "from": "denis_egan_coilbwee",
+      "to": "patrick_egan_coilbee_1922",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-1817578",
+      "confidence": "documented",
+      "note": "Father directly named on original civil birth register."
+    },
+    {
+      "from": "margaret_daly_egan",
+      "to": "patrick_egan_coilbee_1922",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-1817578",
+      "confidence": "documented",
+      "note": "Mother directly named on original civil birth register, formerly Daly."
+    },
+    {
+      "from": "denis_egan_coilbwee",
+      "to": "michael_francis_egan_coilbee_1923",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-2025375",
+      "confidence": "documented",
+      "note": "Father directly named on original civil birth register."
+    },
+    {
+      "from": "margaret_daly_egan",
+      "to": "michael_francis_egan_coilbee_1923",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-2025375",
+      "confidence": "documented",
+      "note": "Mother directly named on original civil birth register, formerly Daly."
+    },
+    {
+      "from": "denis_egan_coilbwee",
+      "to": "william_egan_coilbee_1926",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188",
+      "confidence": "documented",
+      "note": "Recorded son to household head Denis in census; household relation, not independent biological proof."
+    },
+    {
+      "from": "margaret_daly_egan",
+      "to": "william_egan_coilbee_1926",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188",
+      "confidence": "tentative",
+      "note": "Margaret was wife of head, reported five births and lived with William. Birth certificate not obtained; biological maternity not stated separately on return."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "patrick_daly_coolnaleen_1888",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+      "confidence": "documented",
+      "note": "Child recorded in census household of Michael Daly, household head; not independent biological proof."
+    },
+    {
+      "from": "mary_murphy_daly",
+      "to": "patrick_daly_coolnaleen_1888",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+      "confidence": "tentative",
+      "note": "Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "john_daly_coolnaleen_1890",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+      "confidence": "documented",
+      "note": "Child recorded in census household of Michael Daly, household head; not independent biological proof."
+    },
+    {
+      "from": "mary_murphy_daly",
+      "to": "john_daly_coolnaleen_1890",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+      "confidence": "tentative",
+      "note": "Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "timothy_daly_coolnaleen_1893",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+      "confidence": "documented",
+      "note": "Child recorded in census household of Michael Daly, household head; not independent biological proof."
+    },
+    {
+      "from": "mary_murphy_daly",
+      "to": "timothy_daly_coolnaleen_1893",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+      "confidence": "tentative",
+      "note": "Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "mary_daly_coolnaleen_1895",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+      "confidence": "documented",
+      "note": "Child recorded in census household of Michael Daly, household head; not independent biological proof."
+    },
+    {
+      "from": "mary_murphy_daly",
+      "to": "mary_daly_coolnaleen_1895",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+      "confidence": "tentative",
+      "note": "Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "michael_daly_coolnaleen_1900",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-35999",
+      "confidence": "documented",
+      "note": "Father explicitly named in original civil birth register."
+    },
+    {
+      "from": "mary_murphy_daly",
+      "to": "michael_daly_coolnaleen_1900",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-35999",
+      "confidence": "documented",
+      "note": "Mother explicitly named in original civil birth register, formerly Murphy."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "cornelius_daly_coolnaleen_1907",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
+      "confidence": "documented",
+      "note": "Child recorded in census household of Michael Daly, household head; not independent biological proof."
+    },
+    {
+      "from": "mary_murphy_daly",
+      "to": "cornelius_daly_coolnaleen_1907",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
+      "confidence": "tentative",
+      "note": "Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "bridget_daly_coolnaleen_1909",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
+      "confidence": "documented",
+      "note": "Child recorded in census household of Michael Daly, household head; not independent biological proof."
+    },
+    {
+      "from": "mary_murphy_daly",
+      "to": "bridget_daly_coolnaleen_1909",
+      "type": "parent",
+      "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
+      "confidence": "tentative",
+      "note": "Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
     }
   ],
   "photo_branches": {
@@ -4204,6 +4577,37 @@
     "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/D-70_M-N-O.pdf#page=371": {
       "label": "1970 Pennsylvania death index · Helen E. and Maurice F. O’Connor (p. 2010)",
       "image_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/D-70_M-N-O.pdf#page=371"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cibi-1538271": {
+      "label": "1918 John Egan civil birth · GRO 1538271",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1918/01260/1523277.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cibi-1737708": {
+      "label": "1920 Ellen Egan civil birth · GRO 1737708",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1920/01220/1507753.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cibi-1817578": {
+      "label": "1922 Patrick Egan civil birth · GRO 1817578",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1922/01158/1483634.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cibi-2025375": {
+      "label": "1923 Michael Francis Egan civil birth · GRO 2025375",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1923/01124/1470812.pdf"
+    },
+    "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1922/05070/4390318.pdf": {
+      "label": "1922 Patrick Egan civil death · original register entry 413",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1922/05070/4390318.pdf"
+    },
+    "https://newtownsandes.jimdofree.com/deaths2010/": {
+      "label": "2010 local obituary report · Mickey Egan of Coilbee (possible identity)"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cide-1847403": {
+      "label": "1934 Mary Daly civil death · GRO 1847403",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1934/04832/4302599.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cibi-35999": {
+      "label": "1900 Michael Daly civil birth · GRO 35999",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1900/01990/1766185.pdf"
     }
   }
 }
