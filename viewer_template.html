@@ -51,7 +51,7 @@ for(const edge of D.relationships){
 const unique=a=>[...new Map(a.map(v=>[v.id,v])).values()],name=id=>P.get(id)?.name||id,years=p=>p.birth||p.death?[(p.birth||'?'),(p.death||'?')].join('–'):'Dates unknown',$=id=>document.getElementById(id);
 const photoPaths=Object.fromEntries(['3618','3619','3620','3621','3622','3623','3624'].map((n,i)=>[n,`photos/${['07-3618','06-3619','05-3620','04-3621','03-3622','02-3623','01-3624'][i]}.jpg`]));
 const evidenceLabel={documented:'Original civil record',secondary:'Secondary source',clear:'Family-photo transcription',tentative:'Unconfirmed'};
-const branches=[['mary_pat_egan','Mary Patricia / Nan'],['denis_egan_coilbwee','Egan / Coilbee'],['john_egan_coilbwee_elder','Egan / Dee ancestors'],['margaret_daly_egan','Daly / Murphy ancestors'],['john_egan_ireland_1874','1874 John: identity to check'],['john_egan','American Egan branch'],['catherine_egan','Egan / Jacob'],['helen_egan','Egan / O’Connor'],['mary_egan','Egan / Brown / Teitz'],['john_oconnor','O’Connor / Kramer'],['theodore_jacob','Jacob descendants'],['catherine_jacob','Jacob / Haley'],['dutch','Dutch’s family']].filter(([id])=>P.has(id));
+const branches=[['mary_pat_egan','Mary Patricia / Nan'],['denis_egan_coilbwee','Egan / Coilbee'],['john_egan_coilbwee_elder','Egan / Dee ancestors'],['margaret_daly_egan','Daly / Murphy ancestors'],['john_egan_ireland_1874','1874 John: identity to check'],['john_egan','American Egan branch'],['catherine_egan','Egan / Jacob'],['helen_egan','Egan / O’Connor'],['mary_egan','Egan / Brown / Teitz'],['john_oconnor','O’Connor / Kramer'],['theodore_jacob','Jacob descendants'],['catherine_jacob','Jacob / Haley'],['george_g_bittner_sr','Maternal Bittner / Freund'],['dutch','Dutch’s family']].filter(([id])=>P.has(id));
 // Layout: each relationship is an isolated three-column row with its own
 // named endpoint buttons. No global SVG edge can cross or visually imply a third person.
 let selectedId='john_egan_coilbwee_elder',mode='overview',history=[],traceDirection=null,treeRoot='john_egan_coilbwee_elder',treeDepth=2,treeDirection='desc';
@@ -90,11 +90,15 @@ const overviewGroups=[
   ['patrick_daly_coolnaleen','Early Daly roots','Patrick Daly'],
   ['john_murphy_coolnaleen','Early Murphy roots','John Murphy']
  ]},
+ {title:'Maternal family roots',note:'The Bittner / Freund family, with evidence separate from the paternal Egan/Jacob lines.',cards:[
+  ['george_g_bittner_sr','Bittner / Freund','George G. Bittner Sr.'],
+  ['jean_m_freund_bittner','Freund / Bittner','Jean M. Freund Bittner']
+ ]},
  {title:'Research questions',note:'Unconfirmed leads are not links in the family tree.',cards:[
   ['john_egan_ireland_1874','1874 John: identity to check','Irish birth record']
  ]}
 ];
-const treeRoots=[['john_egan_coilbwee_elder','Irish Egan / Dee'],['john_egan','American Egan / Kane'],['denis_egan_coilbwee','Denis Egan / Daly'],['helen_egan','Egan / O’Connor'],['john_oconnor','O’Connor / Kramer'],['catherine_egan','Egan / Jacob'],['william_jacob','William (Jake) / Peggy Jacob'],['edward_jacob','Edward / Mary Pat'],['mary_egan','Egan / Brown / Teitz'],['catherine_jacob','Jacob / Haley'],['margaret_daly_egan','Daly / Murphy'],['william_egan_coilbwee','Egan ancestors'],['john_dee_coilbwee','Dee ancestors'],['patrick_daly_coolnaleen','Daly ancestors'],['john_murphy_coolnaleen','Murphy ancestors']].filter(([id])=>P.has(id));
+const treeRoots=[['john_egan_coilbwee_elder','Irish Egan / Dee'],['john_egan','American Egan / Kane'],['denis_egan_coilbwee','Denis Egan / Daly'],['helen_egan','Egan / O’Connor'],['john_oconnor','O’Connor / Kramer'],['catherine_egan','Egan / Jacob'],['william_jacob','William (Jake) / Peggy Jacob'],['edward_jacob','Edward / Mary Pat'],['mary_egan','Egan / Brown / Teitz'],['catherine_jacob','Jacob / Haley'],['margaret_daly_egan','Daly / Murphy'],['william_egan_coilbwee','Egan ancestors'],['john_dee_coilbwee','Dee ancestors'],['patrick_daly_coolnaleen','Daly ancestors'],['john_murphy_coolnaleen','Murphy ancestors'],['george_g_bittner_sr','Maternal Bittner / Freund']].filter(([id])=>P.has(id));
 const rootIds=new Set(treeRoots.map(([id])=>id));
 const otherRoots=D.people.filter(p=>!rootIds.has(p.id)&&!(parents.get(p.id)||[]).length&&(children.get(p.id)||[]).length&&!(partners.get(p.id)||[]).some(r=>rootIds.has(r.id))).map(p=>[p.id,p.name+' family']);
 // One canonical global genealogy. A partner-union constraint establishes a

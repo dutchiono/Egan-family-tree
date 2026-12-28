@@ -2266,6 +2266,69 @@
         "Born 18 December 1911 at Coolnaleen, original civil birth register entry 334; mother Mary Daly formerly Murphy and father Michael Daly, labourer, who registered the birth. Later life unverified.",
         "Born after the 1911 census."
       ]
+    },
+    {
+      "id": "george_g_bittner_sr",
+      "name": "George G. Bittner Sr.",
+      "birth": "1924",
+      "death": "1997",
+      "sources": [
+        "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+        "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ber-bj.htm",
+        "https://www.interment.net/united-states/pennsylvania/veterans-burials/transcription/731.php?page=1095&sort=za",
+        "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA"
+      ],
+      "notes": [
+        "Born 31 October 1924; died 27 August 1997. Calvary Catholic Cemetery transcription records section H, lot 541, space 1. VA-derived cemetery transcription independently agrees with dates and burial. His widow Jean’s obituary identifies him by name as spouse.",
+        "Original 1950 NARA census, ED 2-970, viewer page 10, printed sheet 9, lines 15–17: George G., head, 26; Jean F., wife, 24; George G., son, 1. The OCR surname is Bittnes. The written middle initial F differs from Jean M. in her obituary; no legal-name correction inferred."
+      ]
+    },
+    {
+      "id": "jean_m_freund_bittner",
+      "name": "Jean M. (Freund) Bittner",
+      "birth": "1926",
+      "death": "2008",
+      "aliases": [
+        "Margaret Jean Bittner (cemetery transcription)"
+      ],
+      "sources": [
+        "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+        "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ber-bj.htm",
+        "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA"
+      ],
+      "notes": [
+        "Died 27 March 2008, age 81, as stated in the obituary. The Calvary Catholic Cemetery transcription identifies Margaret Jean Bittner (28 March 1926 – 27 March 2008), section H, lot 541, space 2, adjacent to George Sr. The shared death date and plot support the alternate name attribution; legal name and birth certificate remain unverified.",
+        "Original 1950 NARA census, ED 2-970, viewer page 10, printed sheet 9, lines 15–17: George G., head, 26; Jean F., wife, 24; George G., son, 1. The OCR surname is Bittnes. The written middle initial F differs from Jean M. in her obituary; no legal-name correction inferred."
+      ]
+    },
+    {
+      "id": "george_g_bittner_jr",
+      "name": "George G. Bittner Jr.",
+      "birth": "1949",
+      "death": "2011",
+      "sources": [
+        "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+        "https://warcholfuneralhome.com/tribute/details/72/George-Bittner/obituary.html",
+        "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA"
+      ],
+      "notes": [
+        "Born 7 January 1949; died 18 July 2011. Named as son in Jean’s obituary and confirmed by his own funeral-home notice.",
+        "Original 1950 NARA census, ED 2-970, viewer page 10, printed sheet 9, lines 15–17: George G., head, 26; Jean F., wife, 24; George G., son, 1. The OCR surname is Bittnes. The written middle initial F differs from Jean M. in her obituary; no legal-name correction inferred."
+      ]
+    },
+    {
+      "id": "mary_elizabeth_bittner_infant",
+      "name": "Mary Elizabeth Bittner (infant)",
+      "birth": "1961",
+      "death": "1961",
+      "sources": [
+        "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1961/D-61%20A-B.pdf#page=171",
+        "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ber-bj.htm"
+      ],
+      "notes": [
+        "Jean’s obituary identifies a late infant daughter Mary Elizabeth. Pennsylvania official 1961 death index, printed page 170 / PDF page 171, Mary E. Bittner, birth and death both 2 October 1961, Pittsburgh, certificate 089195, mother’s maiden surname indexed FRIEND (variant of Freund; no correction inferred). Cemetery custodian transcription independently records full name Mary Elizabeth Bittner, died 2 October 1961, section 8, row 39, space 28. These records strongly corroborate the identity; cause and circumstances of death unknown. Distinct from paternal Jacob infant."
+      ]
     }
   ],
   "relationships": [
@@ -4420,6 +4483,62 @@
       "source": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1912/01496/1608533.pdf",
       "confidence": "documented",
       "note": "Both parents explicitly named in original civil birth register."
+    },
+    {
+      "from": "george_g_bittner_sr",
+      "to": "jean_m_freund_bittner",
+      "type": "partner",
+      "source": "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA",
+      "confidence": "documented",
+      "note": "Original 1950 NARA census explicitly identifies Jean as wife of head George G. Corroborates family obituary; this is census relationship evidence, not a civil certificate."
+    },
+    {
+      "from": "jean_m_freund_bittner",
+      "to": "jeanmarie",
+      "type": "parent",
+      "source": "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+      "confidence": "secondary",
+      "note": "Named as child in Jean’s obituary."
+    },
+    {
+      "from": "george_g_bittner_sr",
+      "to": "jeanmarie",
+      "type": "parent",
+      "source": "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+      "confidence": "secondary",
+      "note": "Reported family relationship: obituary names George Sr. as spouse and this person among children; civil parentage record not yet obtained."
+    },
+    {
+      "from": "jean_m_freund_bittner",
+      "to": "george_g_bittner_jr",
+      "type": "parent",
+      "source": "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+      "confidence": "secondary",
+      "note": "Named as child in Jean’s obituary. Original 1950 census places Jean (wife) and George G. Jr. (son of head) in same household; relationship to head, rather than explicit biological proof of mother, is recorded."
+    },
+    {
+      "from": "george_g_bittner_sr",
+      "to": "george_g_bittner_jr",
+      "type": "parent",
+      "source": "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA",
+      "confidence": "documented",
+      "note": "Original 1950 NARA census explicitly identifies George G. age 1 as son of head George G. age 26. Corroborates family obituary; this is census relationship evidence, not a civil certificate."
+    },
+    {
+      "from": "jean_m_freund_bittner",
+      "to": "mary_elizabeth_bittner_infant",
+      "type": "parent",
+      "source": "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+      "confidence": "secondary",
+      "note": "Named as child in Jean’s obituary. Pennsylvania death index names mother’s maiden surname FRIEND; date, cemetery name, and obituary corroborate identity. Original certificate still needed for full parentage."
+    },
+    {
+      "from": "george_g_bittner_sr",
+      "to": "mary_elizabeth_bittner_infant",
+      "type": "parent",
+      "source": "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+      "confidence": "secondary",
+      "note": "Reported family relationship: obituary names George Sr. as spouse and this person among children; civil parentage record not yet obtained."
     }
   ],
   "photo_branches": {
@@ -4825,6 +4944,24 @@
     },
     "https://ccapgh.org/burial-record/egan-bridget-kane-67688/": {
       "label": "Catholic Cemeteries Association · official Bridget Kane Egan burial record"
+    },
+    "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300": {
+      "label": "2008 Jean M. Freund Bittner obituary · Pittsburgh Tribune-Review"
+    },
+    "https://warcholfuneralhome.com/tribute/details/72/George-Bittner/obituary.html": {
+      "label": "2011 George G. Bittner Jr. obituary · Warchol Funeral Home"
+    },
+    "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ber-bj.htm": {
+      "label": "Calvary Catholic Cemetery · custodian records transcription"
+    },
+    "https://www.interment.net/united-states/pennsylvania/veterans-burials/transcription/731.php?page=1095&sort=za": {
+      "label": "Pennsylvania veterans burials · VA-derived transcription"
+    },
+    "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA": {
+      "label": "1950 U.S. census · Allegheny ED 2-970, viewer p10 / sheet 9, lines 15–17"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1961/D-61%20A-B.pdf#page=171": {
+      "label": "Pennsylvania 1961 death index · Mary E. Bittner, certificate 089195, printed p170 / PDF p171"
     }
   }
 }
