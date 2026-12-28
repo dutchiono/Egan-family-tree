@@ -2297,11 +2297,14 @@
       "sources": [
         "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
         "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ber-bj.htm",
-        "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA"
+        "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19480411&printsec=frontpage&hl=en",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1948/D-48%20E-G.pdf#page=130"
       ],
       "notes": [
         "Died 27 March 2008, age 81, as stated in the obituary. The Calvary Catholic Cemetery transcription identifies Margaret Jean Bittner (28 March 1926 – 27 March 2008), section H, lot 541, space 2, adjacent to George Sr. The shared death date and plot support the alternate name attribution; legal name and birth certificate remain unverified.",
-        "Original 1950 NARA census, ED 2-970, viewer page 10, printed sheet 9, lines 15–17: George G., head, 26; Jean F., wife, 24; George G., son, 1. The OCR surname is Bittnes. The written middle initial F differs from Jean M. in her obituary; no legal-name correction inferred."
+        "Original 1950 NARA census, ED 2-970, viewer page 10, printed sheet 9, lines 15–17: George G., head, 26; Jean F., wife, 24; George G., son, 1. The OCR surname is Bittnes. The written middle initial F differs from Jean M. in her obituary; no legal-name correction inferred.",
+        "The original Pittsburgh Press death notice of Edward J. Friend, 11 April 1948, names Oscar and Veronica Cochran Freund as his parents and Jean Bittner as sister. Jean’s obituary independently names Edward as a late sibling and names the overlapping sibling group. Together they strongly corroborate Jean’s parents; direct civil birth parentage is not yet in hand."
       ]
     },
     {
@@ -2360,6 +2363,41 @@
       ],
       "notes": [
         "Richard H. Bittner’s obituary names Alma (Weisser) Bittner as mother and George as brother. George G. Sr.’s 1997 obituary reciprocally names Richard and overlapping siblings; their shared parental family is strongly supported but original birth records for George remain needed. Pennsylvania death index records Alma C. Bittner, age 65, Pittsburgh, 4 December 1960, certificate 109446. Age-derived birth year approximate (1894–1895). A cemetery transcription uses the differing forename Anna; this spelling is not adopted as proof of legal identity."
+      ]
+    },
+    {
+      "id": "oscar_r_freund",
+      "name": "Oscar R. Freund",
+      "birth": "",
+      "death": "1934",
+      "sources": [
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19480411&printsec=frontpage&hl=en",
+        "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1934/D-34%20F-G.pdf#page=87",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1948/D-48%20E-G.pdf#page=130",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19421230&printsec=frontpage&hl=en"
+      ],
+      "notes": [
+        "The original 11 April 1948 Pittsburgh Press death notice for Edward J. Friend names his late parents Oscar and Veronica Cochran Freund and his sister Jean Bittner; Jean’s 2008 obituary independently lists Edward and the matching siblings. The surname Friend/Freund spelling varies by source; no legal-name correction is inferred. Official 1934 Pennsylvania death index records Oscar R. Freund, Pittsburgh, died 23 November 1934, certificate 98409. Exact birth date and earlier parents remain unverified.",
+        "Veronica’s original December 1942 death notice explicitly identifies her as the wife of the late Oscar R. Freund. Marriage date remains unverified."
+      ]
+    },
+    {
+      "id": "veronica_cochran_freund",
+      "name": "Veronica J. (Cochran) Freund",
+      "birth": "",
+      "death": "1942",
+      "sources": [
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19480411&printsec=frontpage&hl=en",
+        "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1948/D-48%20E-G.pdf#page=130",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1942/D-42%20E-G.pdf#page=134",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19421230&printsec=frontpage&hl=en",
+        "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-fre-fu.htm"
+      ],
+      "notes": [
+        "The original 11 April 1948 Pittsburgh Press death notice for Edward J. Friend names his late parents Oscar and Veronica Cochran Freund and his sister Jean Bittner. Jean’s 2008 obituary reciprocally names Edward and matching siblings.",
+        "Original Pittsburgh Press death notice, 30 December 1942, viewer p24 of 30, first death-notice column: Veronica J. née Cochran, wife of late Oscar R. Freund, died Monday 28 December 1942. Official Pennsylvania death index (printed p660/PDF p134) names Veronica J. Freund, Pittsburgh, same date, certificate 106469. Calvary cemetery transcription lists Veronica Friend, 31 December 1942, B/59/5; this later date aligns with the Thursday funeral and is likely a burial date, not her established death date. Exact birth and wedding dates remain unverified."
       ]
     }
   ],
@@ -4587,6 +4625,30 @@
       "source": "https://www.laniganfuneralhome.com/obituary/Richard-BittnerSr",
       "confidence": "secondary",
       "note": "Reciprocal sibling identifications in George’s 1997 obituary and Richard’s 2024 obituary strongly support the shared parent family; Richard’s obituary explicitly names this parent. George’s original birth/census record remains needed."
+    },
+    {
+      "from": "oscar_r_freund",
+      "to": "jean_m_freund_bittner",
+      "type": "parent",
+      "source": "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19480411&printsec=frontpage&hl=en",
+      "confidence": "secondary",
+      "note": "Original 1948 newspaper notice explicitly names Edward’s parents and sister Jean Bittner; Jean’s 2008 obituary independently corroborates the sibling relationship. Strong reciprocal obituary evidence for the shared parental family, pending direct civil birth evidence for Jean."
+    },
+    {
+      "from": "veronica_cochran_freund",
+      "to": "jean_m_freund_bittner",
+      "type": "parent",
+      "source": "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19480411&printsec=frontpage&hl=en",
+      "confidence": "secondary",
+      "note": "Original 1948 newspaper notice explicitly names Edward’s parents and sister Jean Bittner; Jean’s 2008 obituary independently corroborates the sibling relationship. Strong reciprocal obituary evidence for the shared parental family, pending direct civil birth evidence for Jean."
+    },
+    {
+      "from": "oscar_r_freund",
+      "to": "veronica_cochran_freund",
+      "type": "partner",
+      "source": "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19421230&printsec=frontpage&hl=en",
+      "confidence": "secondary",
+      "note": "Original 30 December 1942 death notice names Veronica J. née Cochran as wife of the late Oscar R. Freund. Marriage attested; wedding date unknown."
     }
   ],
   "photo_branches": {
@@ -5022,6 +5084,24 @@
     },
     "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1960/D-60%20A-B.pdf#page=171": {
       "label": "Pennsylvania 1960 death index · Alma C. Bittner, certificate 109446, PDF p171"
+    },
+    "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19480411&printsec=frontpage&hl=en": {
+      "label": "Pittsburgh Press, 11 April 1948 · printed p38 (viewer p35 of 69), Edward J. Friend death notice"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1934/D-34%20F-G.pdf#page=87": {
+      "label": "Pennsylvania 1934 death index · Oscar R. Freund, certificate 98409, printed p653 / PDF p87"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1948/D-48%20E-G.pdf#page=130": {
+      "label": "Pennsylvania 1948 death index · Edward J. Freund, certificate 39771, printed p650 / PDF p130"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1942/D-42%20E-G.pdf#page=134": {
+      "label": "Pennsylvania 1942 death index · Veronica J. Freund, certificate 106469, printed p660/PDF p134"
+    },
+    "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19421230&printsec=frontpage&hl=en": {
+      "label": "Pittsburgh Press, Wednesday 30 December 1942 · viewer p24 of 30, Veronica J. Cochran Freund death notice"
+    },
+    "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-fre-fu.htm": {
+      "label": "Calvary Catholic Cemetery · custodian record transcription, Veronica Friend"
     }
   }
 }
