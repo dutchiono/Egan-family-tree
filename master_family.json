@@ -1696,32 +1696,36 @@
       "id": "john_egan_coilbwee_elder",
       "name": "John Egan (Coilbwee)",
       "birth": "c. 1843",
-      "death": "",
+      "death": "1919",
       "sources": [
         "https://www.irishgenealogy.ie/view/?record_id=cima-3054266",
         "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346",
         "https://www.irishgenealogy.ie/view/?record_id=cibi-11047824",
         "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5666400&c20_year=1901",
-        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911"
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911",
+        "https://www.irishgenealogy.ie/view/?record_id=cide-5733821"
       ],
       "notes": [
-        "Married Ellen Dee, 26 January 1868 at Listowel Roman Catholic chapel; age 25 and resident Coilbwee, labourer. Approximate birth year derived from marriage age; 1901 age 70 and 1911 age 75 disagree. Father William Egan. No exact birth or death date established."
+        "Married Ellen Dee, 26 January 1868 at Listowel Roman Catholic chapel; age 25 and resident Coilbwee, labourer. Approximate birth year derived from marriage age; 1901 age 70 and 1911 age 75 disagree. Father William Egan. No exact birth date established.",
+        "Strong identity match: death entry 493, 25 November 1919, Coilbee, widower and labourer, age 92; Margaret Egan present at death. Recorded age varies substantially from earlier marriage and census records; birth year is unresolved."
       ]
     },
     {
       "id": "ellen_dee_egan",
       "name": "Ellen Dee Egan",
       "birth": "c. 1846",
-      "death": "",
+      "death": "1917",
       "sources": [
         "https://www.irishgenealogy.ie/view/?record_id=cima-3054266",
         "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346",
         "https://www.irishgenealogy.ie/view/?record_id=cibi-11047824",
         "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5666400&c20_year=1901",
-        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911"
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911",
+        "https://www.irishgenealogy.ie/view/?record_id=cide-5548584"
       ],
       "notes": [
-        "Servant and resident of Coilbwee, age 22 at marriage on 26 January 1868. Approximate birth year from marriage age; census ages 50 (1901) and 68 (1911) differ. Father John Dee. 1911 census records 43 years married, ten children born and nine living. No exact birth or death date established."
+        "Servant and resident of Coilbwee, age 22 at marriage on 26 January 1868. Approximate birth year from marriage age; census ages 50 (1901) and 68 (1911) differ. Father John Dee. 1911 census records 43 years married, ten children born and nine living. No exact birth date established.",
+        "Strong identity match: amended death entry 438 records 16 February 1917, Coilbee, wife of labourer, age 73; occupier Denis Egan informant. Age differs from marriage and census estimates."
       ]
     },
     {
@@ -3837,6 +3841,14 @@
     "https://www.irishgenealogy.ie/view/?record_id=cide-463479": {
       "label": "1970 Margaret Egan civil death · GRO 463479",
       "image_url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1970/04151/4055476.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cide-5548584": {
+      "label": "1917 Ellen Egan civil death · GRO 5548584",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1917/05218/4443900.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cide-5733821": {
+      "label": "1919 John Egan civil death · GRO 5733821",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1919/05134/4414108.pdf"
     }
   }
 }
