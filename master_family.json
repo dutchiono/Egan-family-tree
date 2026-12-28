@@ -6,9 +6,17 @@
       "birth": "1874",
       "death": "1957",
       "sources": [
-        "3620.jpg / 3619.jpg / 3618.jpg"
+        "3620.jpg / 3619.jpg / 3618.jpg",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346",
+        "https://github.com/dutchiono/Egan-family-tree/blob/main/research/COILBEE-IRISH-RECORDS-2026-12-27.md",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1957/D-57%20E-FUR.pdf",
+        "https://interment.net/data/us/pa/allegheny/calvary-cemetery/records-ea-el.htm"
       ],
-      "notes": []
+      "notes": [
+        "The Irish birth for John Egan (1 April 1874, parents John Egan and Ellen Dee) is a possible identity match, not established. U.S. immigration, marriage, naturalization or death records must connect the two records before merging.",
+        "Pennsylvania official 1957 death index, PDF page 13 (printed p. 532), records John Egan, age 80, Pittsburgh, died 2 November 1957, certificate 97103. These details and the Calvary cemetery transcription identify the American John in the family chart; age 80 conflicts with an April 1874 birth (83). Original Pennsylvania death certificate and parentage needed before merging with the Irish John.",
+        "Calvary Catholic Cemetery transcription places John Egan and Bridget Kane Egan in Section R, Lot 17, Space 5; Cornelius J. and Nora B. Egan in same plot, Space 6."
+      ]
     },
     {
       "id": "bridget_kane",
@@ -56,9 +64,13 @@
       "birth": "1916",
       "death": "2005",
       "sources": [
-        "3620.jpg / 3619.jpg / 3618.jpg"
+        "3620.jpg / 3619.jpg / 3618.jpg",
+        "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/catherine-jacob-obituary?id=42858398",
+        "https://github.com/dutchiono/Egan-family-tree/blob/main/research/COILBEE-IRISH-RECORDS-2026-12-27.md"
       ],
-      "notes": []
+      "notes": [
+        "2005 obituary identifies husband Theodore K. Jacob and son Edward P. Jacob. The proposed common Egan ancestor remains contingent on linking the American John Egan to the Irish 1874 birth."
+      ]
     },
     {
       "id": "mary_egan",
@@ -115,19 +127,23 @@
     },
     {
       "id": "edward_jacob",
-      "name": "Edward Phillip Jacob",
+      "name": "Edward Philip Jacob",
       "birth": "1935",
       "death": "2006",
       "sources": [
         "3620.jpg / 3619.jpg / 3618.jpg",
-        "3621.jpg"
+        "3621.jpg",
+        "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+        "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/catherine-jacob-obituary?id=42858398"
       ],
       "notes": [
-        "Same person as abbreviated label on this photo."
+        "Same person as abbreviated label on this photo.",
+        "Middle name spelled Philip in spouse’s funeral home notice. 1935–2006 dates retained from family photographs; marriage to Mary Patricia in 1958 is stated by the obituary, certificate not yet found."
       ],
       "aliases": [
         "Ed Jacob",
-        "Ed"
+        "Ed",
+        "Edward Phillip Jacob"
       ]
     },
     {
@@ -1335,13 +1351,22 @@
     },
     {
       "id": "mary_pat_egan",
-      "name": "Mary Pat Egan",
-      "birth": "",
-      "death": "",
+      "name": "Mary Patricia Egan Jacob",
+      "birth": "1937",
+      "death": "2026",
       "sources": [
-        "3624.jpg"
+        "3624.jpg",
+        "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+        "https://listowelparish.com/27th-december-2026/",
+        "https://www.logainm.ie/en/23904"
       ],
-      "notes": []
+      "notes": [
+        "Born 14 December 1937 in Listowel; died 21 December 2026 in Pennsylvania, per her funeral home notice. Parents Denis Egan and Margaret Daly; husband Edward Philip Jacob and marriage in 1958 per the same notice. This is secondary evidence; 1937 Irish birth record has not been obtained."
+      ],
+      "aliases": [
+        "Mary Pat Egan",
+        "Mary Pat Jacob"
+      ]
     },
     {
       "id": "corey",
@@ -1642,6 +1667,168 @@
         "3624.jpg"
       ],
       "notes": []
+    },
+    {
+      "id": "william_egan_coilbwee",
+      "name": "William Egan (Coilbwee)",
+      "birth": "",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cima-3054266"
+      ],
+      "notes": [
+        "Father of John Egan named in the 26 January 1868 marriage register; occupation labourer. No birth or death date located."
+      ]
+    },
+    {
+      "id": "john_dee_coilbwee",
+      "name": "John Dee",
+      "birth": "",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cima-3054266"
+      ],
+      "notes": [
+        "Father of Ellen Dee named in the 1868 marriage register; labourer. No birth or death date located."
+      ]
+    },
+    {
+      "id": "john_egan_coilbwee_elder",
+      "name": "John Egan (Coilbwee)",
+      "birth": "c. 1843",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cima-3054266",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-11047824",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5666400&c20_year=1901",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911"
+      ],
+      "notes": [
+        "Married Ellen Dee, 26 January 1868 at Listowel Roman Catholic chapel; age 25 and resident Coilbwee, labourer. Approximate birth year derived from marriage age; 1901 age 70 and 1911 age 75 disagree. Father William Egan. No exact birth or death date established."
+      ]
+    },
+    {
+      "id": "ellen_dee_egan",
+      "name": "Ellen Dee Egan",
+      "birth": "c. 1846",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cima-3054266",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-11047824",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5666400&c20_year=1901",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911"
+      ],
+      "notes": [
+        "Servant and resident of Coilbwee, age 22 at marriage on 26 January 1868. Approximate birth year from marriage age; census ages 50 (1901) and 68 (1911) differ. Father John Dee. 1911 census records 43 years married, ten children born and nine living. No exact birth or death date established."
+      ]
+    },
+    {
+      "id": "john_egan_ireland_1874",
+      "name": "John Egan (Irish birth record)",
+      "birth": "1874",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346",
+        "https://github.com/dutchiono/Egan-family-tree/blob/main/research/COILBEE-IRISH-RECORDS-2026-12-27.md"
+      ],
+      "notes": [
+        "Born 1 April 1874; father John Egan (labourer) and mother Ellen Egan née Dee. Registration no. 371, registered by father 8 April 1874. Exact birthplace spelling requires another handwriting pass. This Irish record must not be merged with the American John Egan (1874–1957) until United States-to-Ireland identity evidence establishes the match."
+      ]
+    },
+    {
+      "id": "denis_egan_coilbwee",
+      "name": "Denis Egan",
+      "birth": "1886",
+      "death": "1961",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-11047824",
+        "https://www.irishgenealogy.ie/view/?record_id=cima-1776459",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5666400&c20_year=1901",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911",
+        "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188",
+        "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+        "https://www.irishgenealogy.ie/view/?record_id=cide-2931974"
+      ],
+      "notes": [
+        "Born 19 January 1886 at Bunagara (Bunagarha); birth register entry 304. Parents John Egan and Ellen Dee. Farm labourer, married Margaret Daly at Listowel 6 November 1917, resident Coilbee. 1926 census schedule 143 identifies this couple and their children in Coilbee; age discrepancies remain as recorded in the log.",
+        "Died 14 November 1961, Coilbee, Listowel, entry 388: farm labourer, married, age 76 as reported (75 by 1886 birth register). Wife Margaret Egan was informant and present at death."
+      ]
+    },
+    {
+      "id": "patrick_daly_coolnaleen",
+      "name": "Patrick Daly",
+      "birth": "",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cima-2444781"
+      ],
+      "notes": [
+        "Identified as father of Michael Daly in the 29 January 1888 Listowel marriage register, labourer and living at that date. No exact birth or death date established."
+      ]
+    },
+    {
+      "id": "john_murphy_coolnaleen",
+      "name": "John Murphy",
+      "birth": "",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cima-2444781"
+      ],
+      "notes": [
+        "Identified as father of Mary Murphy in the 29 January 1888 marriage register, labourer and living at that date. No exact birth or death date established."
+      ]
+    },
+    {
+      "id": "michael_daly_coolnaleen",
+      "name": "Michael Daly",
+      "birth": "c. 1866",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-10728845",
+        "https://www.irishgenealogy.ie/view/?record_id=cima-1776459",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911"
+      ],
+      "notes": [
+        "Labourer, resident Coolnaleen, age 22 at marriage 29 January 1888 to Mary Murphy. Father Patrick Daly. Age at marriage implies c. 1865–1866 birth; 1901 and 1911 census ages are consistent to about one year. Father of Margaret Daly per her 1897 birth and 1917 marriage. No exact death date established."
+      ]
+    },
+    {
+      "id": "mary_murphy_daly",
+      "name": "Mary Murphy Daly",
+      "birth": "c. 1868",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-10728845",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911"
+      ],
+      "notes": [
+        "Resident Coolnaleen, age 20 when married Michael Daly 29 January 1888 at Listowel Roman Catholic chapel. Father John Murphy. Mother of Margaret Daly per 1897 civil birth register. Census 1911 records eight children born and surviving. Age at marriage implies c. 1867–1868, no exact birth or death date established."
+      ]
+    },
+    {
+      "id": "margaret_daly_egan",
+      "name": "Margaret Daly Egan",
+      "birth": "1897",
+      "death": "1970",
+      "sources": [
+        "https://www.irishgenealogy.ie/view/?record_id=cibi-10728845",
+        "https://www.irishgenealogy.ie/view/?record_id=cima-1776459",
+        "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901",
+        "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
+        "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+        "https://www.irishgenealogy.ie/view/?record_id=cide-463479"
+      ],
+      "notes": [
+        "Born 2 November 1897, Coolnaleen; civil birth names Michael Daly (labourer) and Mary Murphy. Married Denis Egan on 6 November 1917 in Listowel, ceremony register age 19, resident Knockane. 1926 household record gives age 27y5m; ages vary and civil birth date takes priority. Funeral home obituary identifies her as mother of Mary Patricia.",
+        "Died 6 February 1970, District Hospital Listowel, entry 4; resident Coilbee, retired housewife, widow, age 72, consistent with 2 November 1897 birth."
+      ]
     }
   ],
   "relationships": [
@@ -2993,9 +3180,9 @@
       "from": "edward_jacob",
       "to": "mary_pat_egan",
       "type": "partner",
-      "source": "3624.jpg",
-      "confidence": "tentative",
-      "note": "Handwritten header may refer to Ed’s spouse."
+      "source": "3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Original photo header suggested spouses; Mary Patricia’s obituary independently identifies spouse Edward Philip Jacob and a 1958 marriage. Civil certificate not yet obtained."
     },
     {
       "from": "phil",
@@ -3268,6 +3455,134 @@
       "source": "3624.jpg",
       "confidence": "clear",
       "note": ""
+    },
+    {
+      "from": "william_egan_coilbwee",
+      "to": "john_egan_coilbwee_elder",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cima-3054266",
+      "confidence": "documented",
+      "note": "Father named in original marriage register."
+    },
+    {
+      "from": "john_dee_coilbwee",
+      "to": "ellen_dee_egan",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cima-3054266",
+      "confidence": "documented",
+      "note": "Father named in original marriage register."
+    },
+    {
+      "from": "john_egan_coilbwee_elder",
+      "to": "john_egan_ireland_1874",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346",
+      "confidence": "documented",
+      "note": "Father named in original birth register."
+    },
+    {
+      "from": "ellen_dee_egan",
+      "to": "john_egan_ireland_1874",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346",
+      "confidence": "documented",
+      "note": "Mother named in original birth register, formerly Dee."
+    },
+    {
+      "from": "john_egan_coilbwee_elder",
+      "to": "denis_egan_coilbwee",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-11047824",
+      "confidence": "documented",
+      "note": "Father in 1886 birth register and 1917 marriage register."
+    },
+    {
+      "from": "ellen_dee_egan",
+      "to": "denis_egan_coilbwee",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-11047824",
+      "confidence": "documented",
+      "note": "Mother in 1886 birth register; 1901/1911 census corroborates family."
+    },
+    {
+      "from": "patrick_daly_coolnaleen",
+      "to": "michael_daly_coolnaleen",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
+      "confidence": "documented",
+      "note": "Father named in original marriage register."
+    },
+    {
+      "from": "john_murphy_coolnaleen",
+      "to": "mary_murphy_daly",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
+      "confidence": "documented",
+      "note": "Father named in original marriage register."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "margaret_daly_egan",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-10728845",
+      "confidence": "documented",
+      "note": "Father named in original birth and 1917 marriage registers."
+    },
+    {
+      "from": "mary_murphy_daly",
+      "to": "margaret_daly_egan",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cibi-10728845",
+      "confidence": "documented",
+      "note": "Mother named in original birth register, formerly Murphy."
+    },
+    {
+      "from": "john_egan_coilbwee_elder",
+      "to": "ellen_dee_egan",
+      "type": "partner",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cima-3054266",
+      "confidence": "documented",
+      "note": "Married 26 January 1868, Roman Catholic chapel at Listowel; GRO 3054266."
+    },
+    {
+      "from": "denis_egan_coilbwee",
+      "to": "margaret_daly_egan",
+      "type": "partner",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cima-1776459",
+      "confidence": "documented",
+      "note": "Married 6 November 1917, Roman Catholic Church of Listowel; GRO 1776459; 1926 census corroborates."
+    },
+    {
+      "from": "michael_daly_coolnaleen",
+      "to": "mary_murphy_daly",
+      "type": "partner",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
+      "confidence": "documented",
+      "note": "Married 29 January 1888, Roman Catholic chapel at Listowel; GRO 2444781."
+    },
+    {
+      "from": "denis_egan_coilbwee",
+      "to": "mary_pat_egan",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies father; original birth certificate not yet obtained."
+    },
+    {
+      "from": "margaret_daly_egan",
+      "to": "mary_pat_egan",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies mother (Margaret Daly); original birth certificate not yet obtained."
+    },
+    {
+      "from": "john_egan_ireland_1874",
+      "to": "john_egan",
+      "type": "possible_same_person",
+      "source": "https://github.com/dutchiono/Egan-family-tree/blob/main/research/COILBEE-IRISH-RECORDS-2026-12-27.md",
+      "confidence": "tentative",
+      "note": "The Irish birth and photo chart share name and stated 1874 birth year. Pennsylvania death index 2 Nov 1957 age 80 contradicts an April 1874 birth (age 83). No direct American-to-Irish identity bridge yet. If proven: Catherine and Mary Patricia were first cousins; Edward Philip and Mary Patricia were first cousins once removed. Not a parent or spouse relationship."
     }
   ],
   "photo_branches": {
@@ -3448,5 +3763,80 @@
       "vince_lanham"
     ]
   },
-  "read_me": "Every relationship retains its source photograph. Tentative links require review. 3618–3620 are overlapping photos of one sheet; identifiers are internal and do not identify living persons outside this file."
+  "read_me": "Original family-photo transcription preserved. New government records are cited by URL; documented relationships are stated in original registers; secondary links derive from the listed published sources, not civil originals; clear means legible family-photo transcription, not independently verified; tentative includes unresolved identity candidates. No new information about living relatives added. See the research and review logs.",
+  "source_catalog": {
+    "https://www.irishgenealogy.ie/view/?record_id=cima-3054266": {
+      "label": "1868 John Egan–Ellen Dee civil marriage · GRO 3054266",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1868/11456/8209469.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cibi-8492346": {
+      "label": "1874 John Egan civil birth · GRO 8492346",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1874/03143/2152693.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cibi-11047824": {
+      "label": "1886 Denis Egan civil birth · GRO 11047824",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1886/02608/1963390.pdf"
+    },
+    "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5666400&c20_year=1901": {
+      "label": "1901 Kylebwee census · household 11, transcription",
+      "image_url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000881472"
+    },
+    "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1172256&c20_year=1911": {
+      "label": "1911 Kylebwee census · household 2",
+      "image_url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002494286"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cima-1776459": {
+      "label": "1917 Denis Egan–Margaret Daly civil marriage · GRO 1776459",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1917/09764/5544284.pdf"
+    },
+    "https://nationalarchives.ie/collections/search-the-1926-census/census-record/#a_id=889188": {
+      "label": "1926 Kylebwee census · household 143",
+      "image_url": "https://nationalarchives.ie/collections/search-the-1926-census/view-1926-pdf/?doc=Kylebwee_2360_0010_0003_0_00005.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cibi-10728845": {
+      "label": "1897 Margaret Daly civil birth · GRO 10728845",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1897/02100/1800407.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cima-2444781": {
+      "label": "1888 Michael Daly–Mary Murphy civil marriage · GRO 2444781",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/marriage_returns/marriages_1888/10762/5925081.pdf"
+    },
+    "https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901": {
+      "label": "1901 Coolnaleen Upper census · household 3, transcription",
+      "image_url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000882088"
+    },
+    "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911": {
+      "label": "1911 Coolnaleen Upper census · household 7",
+      "image_url": "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002495368"
+    },
+    "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob": {
+      "label": "Mary Patricia Egan Jacob · funeral home obituary (secondary evidence)"
+    },
+    "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/catherine-jacob-obituary?id=42858398": {
+      "label": "Catherine Egan Jacob · 2005 obituary (secondary evidence)"
+    },
+    "https://listowelparish.com/27th-december-2026/": {
+      "label": "Listowel parish newsletter · 27 Dec 2026 (secondary evidence)"
+    },
+    "https://www.logainm.ie/en/23904": {
+      "label": "Official Placenames Database · An Choill Bhuí / Kylebwee"
+    },
+    "https://github.com/dutchiono/Egan-family-tree/blob/main/research/COILBEE-IRISH-RECORDS-2026-12-27.md": {
+      "label": "Research notes and identity evidence"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1957/D-57%20E-FUR.pdf": {
+      "label": "Pennsylvania State Archives death index (1957), p. 532, certificate 97103"
+    },
+    "https://interment.net/data/us/pa/allegheny/calvary-cemetery/records-ea-el.htm": {
+      "label": "Calvary Catholic Cemetery · diocesan record transcription (secondary)"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cide-2931974": {
+      "label": "1961 Denis Egan civil death · GRO 2931974",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1961/04312/4112307.pdf"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cide-463479": {
+      "label": "1970 Margaret Egan civil death · GRO 463479",
+      "image_url": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1970/04151/4055476.pdf"
+    }
+  }
 }

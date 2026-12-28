@@ -167,7 +167,7 @@ debbie_haley,javier_gdovic,parent,3621.jpg,clear,
 michael_haley,henry_michael_haley,parent,3621.jpg,clear,
 phil,jeanmarie,partner,3624.jpg,clear,
 edward_jacob,phil,parent,3624.jpg,tentative,Header Ed (Mary Pat Egan) seems to indicate Phil’s parent; verify.
-edward_jacob,mary_pat_egan,partner,3624.jpg,tentative,Handwritten header may refer to Ed’s spouse.
+edward_jacob,mary_pat_egan,partner,3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Original photo header suggested spouses; Mary Patricia’s obituary independently identifies spouse Edward Philip Jacob and a 1958 marriage. Civil certificate not yet obtained.
 phil,dutch,parent,3624.jpg,clear,
 phil,corey,parent,3624.jpg,clear,
 phil,kelley_phil,parent,3624.jpg,clear,
@@ -202,3 +202,19 @@ carrie,tim_meyer,partner,3624.jpg,clear,
 carrie,ray,parent,3624.jpg,clear,
 carrie,jack_meyer,parent,3624.jpg,clear,
 maura,vince_lanham,partner,3624.jpg,clear,
+william_egan_coilbwee,john_egan_coilbwee_elder,parent,https://www.irishgenealogy.ie/view/?record_id=cima-3054266,documented,Father named in original marriage register.
+john_dee_coilbwee,ellen_dee_egan,parent,https://www.irishgenealogy.ie/view/?record_id=cima-3054266,documented,Father named in original marriage register.
+john_egan_coilbwee_elder,john_egan_ireland_1874,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-8492346,documented,Father named in original birth register.
+ellen_dee_egan,john_egan_ireland_1874,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-8492346,documented,"Mother named in original birth register, formerly Dee."
+john_egan_coilbwee_elder,denis_egan_coilbwee,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-11047824,documented,Father in 1886 birth register and 1917 marriage register.
+ellen_dee_egan,denis_egan_coilbwee,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-11047824,documented,Mother in 1886 birth register; 1901/1911 census corroborates family.
+patrick_daly_coolnaleen,michael_daly_coolnaleen,parent,https://www.irishgenealogy.ie/view/?record_id=cima-2444781,documented,Father named in original marriage register.
+john_murphy_coolnaleen,mary_murphy_daly,parent,https://www.irishgenealogy.ie/view/?record_id=cima-2444781,documented,Father named in original marriage register.
+michael_daly_coolnaleen,margaret_daly_egan,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-10728845,documented,Father named in original birth and 1917 marriage registers.
+mary_murphy_daly,margaret_daly_egan,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-10728845,documented,"Mother named in original birth register, formerly Murphy."
+john_egan_coilbwee_elder,ellen_dee_egan,partner,https://www.irishgenealogy.ie/view/?record_id=cima-3054266,documented,"Married 26 January 1868, Roman Catholic chapel at Listowel; GRO 3054266."
+denis_egan_coilbwee,margaret_daly_egan,partner,https://www.irishgenealogy.ie/view/?record_id=cima-1776459,documented,"Married 6 November 1917, Roman Catholic Church of Listowel; GRO 1776459; 1926 census corroborates."
+michael_daly_coolnaleen,mary_murphy_daly,partner,https://www.irishgenealogy.ie/view/?record_id=cima-2444781,documented,"Married 29 January 1888, Roman Catholic chapel at Listowel; GRO 2444781."
+denis_egan_coilbwee,mary_pat_egan,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies father; original birth certificate not yet obtained.
+margaret_daly_egan,mary_pat_egan,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies mother (Margaret Daly); original birth certificate not yet obtained.
+john_egan_ireland_1874,john_egan,possible_same_person,https://github.com/dutchiono/Egan-family-tree/blob/main/research/COILBEE-IRISH-RECORDS-2026-12-27.md,tentative,The Irish birth and photo chart share name and stated 1874 birth year. Pennsylvania death index 2 Nov 1957 age 80 contradicts an April 1874 birth (age 83). No direct American-to-Irish identity bridge yet. If proven: Catherine and Mary Patricia were first cousins; Edward Philip and Mary Patricia were first cousins once removed. Not a parent or spouse relationship.

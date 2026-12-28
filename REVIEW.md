@@ -12,3 +12,6 @@ The CSV lists identity candidates and unclear links. Do not merge a possible mat
 - **R08 — Mary B. Brown on 3622 / Mary Egan Brown (1909) and Thomas Brown:** Drawing suggests Mary B. Brown is their child; confirm against family records. (parentage tentative)
 - **R09 — Jeanmarie, Phil, Dutch on 3624 / full legal names and surnames:** Photo provides given names only; avoid filling them by assumption. (needs input)
 - **R10 — Theodore Jacob descendants on 3619 / spouses versus children:** Handwritten horizontal braces do not reliably show which names are spouses and which are children. (needs input)
+
+- **R11 — John Egan, born 1 Apr 1874 in Irish civil register / John Egan (1874–1957) in American photo tree:** Possible same person. Pennsylvania death index gives age 80 in 1957 (certificate 97103), inconsistent with age 83 if born 1 Apr 1874. Obtain parents/birthplace on the original US death, marriage, immigration or naturalization record. (identity unresolved)
+- **R12 — Mary Patricia Egan Jacob / Denis Egan and Margaret Daly:** Obituary identifies parents and spouse; original 1937 birth and 1958 marriage certificates are still needed. (secondary evidence)
