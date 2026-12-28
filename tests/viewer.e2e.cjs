@@ -63,6 +63,12 @@ const sort=a=>[...a].sort(),key=r=>[r.from,r.to,r.type,r.confidence].join('|');
     for(const id of ['edward_cochran_elder','edward_j_cochran','margaret_a_kelly_cochran','veronica_cochran_freund'])assert.equal(await forest.locator('.pedigree-node[data-person-id='+id+']').count(),1);
     await select('veronica_cochran_freund');await page.getByRole('button',{name:'Details',exact:true}).click();assert.equal(await ins.getByRole('link',{name:/Original 1900 U.S. census.*ED 266/}).count(),1);await ins.getByRole('button',{name:'Close details'}).click();
   }
+  if(P.has('john_j_weisser')){
+    assert.deepEqual(D.relationships.filter(r=>r.type==='parent'&&r.to==='alma_c_weisser_bittner').map(r=>[r.from,r.confidence]).sort(),[['clara_i_weisser','secondary'],['john_j_weisser','secondary']]);
+    await select('alma_c_weisser_bittner');await page.getByRole('button',{name:'Ancestors',exact:true}).click();await ready();
+    for(const id of ['john_j_weisser','clara_i_weisser','alma_c_weisser_bittner'])assert.equal(await forest.locator('.pedigree-node[data-person-id='+id+']').count(),1);
+    await select('alma_c_weisser_bittner');await page.getByRole('button',{name:'Details',exact:true}).click();assert.equal(await ins.getByRole('link',{name:/Original 1900 U.S. census.*ED 253/}).count(),1);await ins.getByRole('button',{name:'Close details'}).click();
+  }
   await select('jennifer_jacob');assert(await forest.locator('.pedigree-node[data-person-id=margaret_jacob]').count());assert(await forest.locator('.pedigree-node[data-person-id=william_jacob]').count());assert.equal(await forest.locator('.pedigree-node[data-person-id=mary_pat_egan]').count(),0);
   await select('mary_pat_egan');assert(await forest.getByText('Married 1958',{exact:true}).count());assert(await forest.getByText('Mary · infant daughter',{exact:true}).isVisible());assert(await forest.locator('.pedigree-node[data-person-id=mary_jacob_infant]').getByText('Died at birth · date unknown',{exact:true}).isVisible());assert.equal(await forest.locator('.pedigree-node[data-person-id=mary_pat_egan]').count(),1);assert.equal(await forest.locator('.pedigree-node[data-person-id=mary_jacob_infant]').count(),1);assert(await forest.locator('.pedigree-node[data-person-id=edward_jacob]').count());assert.equal(await forest.locator('.pedigree-node[data-person-id=jennifer_jacob]').count(),0);
   for(const r of D.relationships.filter(r=>r.from==='mary_pat_egan'&&r.type==='parent'))assert(await forest.locator('.pedigree-node[data-person-id='+r.to+']').count());
