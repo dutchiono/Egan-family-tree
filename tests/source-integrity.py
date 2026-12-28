@@ -24,7 +24,12 @@ assert 'william_egan_coilbee_1926' in children('denis_egan_coilbwee','documented
 assert 'william_egan_coilbee_1926' in children('margaret_daly_egan','tentative')
 dalys={'patrick_daly_coolnaleen_1888','john_daly_coolnaleen_1890','timothy_daly_coolnaleen_1893','mary_daly_coolnaleen_1895','cornelius_daly_coolnaleen_1907','bridget_daly_coolnaleen_1909'}
 assert dalys|{'michael_daly_coolnaleen_1900','margaret_daly_egan'}<=children('michael_daly_coolnaleen','documented')
-assert dalys<=children('mary_murphy_daly','tentative')
+assert dalys-{'cornelius_daly_coolnaleen_1907','bridget_daly_coolnaleen_1909'}<=children('mary_murphy_daly','tentative')
+newly_verified={'cornelius_daly_coolnaleen_1907','bridget_daly_coolnaleen_1909','johanna_daly_coolnaleen_1903','denis_daly_coolnaleen_1911'}
+for pid in ('michael_daly_coolnaleen','mary_murphy_daly'):assert newly_verified<=children(pid,'documented')
+assert p['john_egan_coilbee_1918']['death']=='1936'
+assert p['edward_jacob']['birth']=='1938' and any('1935' in n for n in p['edward_jacob']['notes'])
+assert any('88174' in n for n in p['theodore_kramer_jacob']['notes']) and any('94508' in n for n in p['theodore_kramer_jacob']['notes'])
 assert {'michael_daly_coolnaleen_1900','margaret_daly_egan'}<=children('mary_murphy_daly','documented')
 assert p['mary_murphy_daly']['death']=='1934'
 assert sum(x['type']=='possible_same_person' and {x['from'],x['to']}=={'john_egan_ireland_1874','john_egan'} and x['confidence']=='tentative' for x in r)==1

@@ -15,12 +15,12 @@ bridget_kane,nora_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 helen_egan,maurice_oconnor,partner,3620.jpg / 3619.jpg / 3618.jpg,clear,Photographed spouse link strongly corroborated by the two matching cemetery records in the same plot and space; civil marriage record not yet located.
 catherine_egan,theodore_kramer_jacob,partner,3620.jpg / 3619.jpg / 3618.jpg,clear,Marriage noted as 1938.
 mary_egan,thomas_brown,partner,3620.jpg / 3619.jpg / 3618.jpg,clear,
-catherine_egan,edward_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
+catherine_egan,edward_jacob,parent,https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en,secondary,Original 2006 family obituary names both parents; civil birth certificate not yet obtained.
 catherine_egan,theodore_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 catherine_egan,catherine_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 catherine_egan,joyce_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 catherine_egan,william_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
-theodore_kramer_jacob,edward_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
+theodore_kramer_jacob,edward_jacob,parent,https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en,secondary,Original 2006 family obituary names both parents; civil birth certificate not yet obtained.
 theodore_kramer_jacob,theodore_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 theodore_kramer_jacob,catherine_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 theodore_kramer_jacob,joyce_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
@@ -166,8 +166,8 @@ tom_haley,michael_haley,parent,3621.jpg,clear,
 debbie_haley,javier_gdovic,parent,3621.jpg,clear,
 michael_haley,henry_michael_haley,parent,3621.jpg,clear,
 phil,jeanmarie,partner,3624.jpg,clear,
-edward_jacob,phil,parent,3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies this surviving child of Mary Patricia and Edward. Original chart label retained; identity/spelling beyond the chart remains unexpanded.
-edward_jacob,mary_pat_egan,partner,3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Original photo header suggested spouses; Mary Patricia’s obituary independently identifies spouse Edward Philip Jacob and a 1958 marriage. Civil certificate not yet obtained.
+edward_jacob,phil,parent,https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en,secondary,Original 2006 obituary corroborates the same children identified by 2026 family funeral notice; civil parentage record still outstanding.
+edward_jacob,mary_pat_egan,partner,3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob; https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en,secondary,Original photo header and both spouses’ published family obituaries confirm a 1958 marriage; 48 years by 2006. Original marriage certificate outstanding.
 phil,dutch,parent,3624.jpg,clear,
 phil,corey,parent,3624.jpg,clear,
 phil,kelley_phil,parent,3624.jpg,clear,
@@ -182,9 +182,9 @@ kelley_phil,mike_smith,partner,3624.jpg,clear,
 kelley_phil,michael_mac,parent,3624.jpg,clear,
 kelley_phil,josie,parent,3624.jpg,clear,
 kelley_phil,declan,parent,3624.jpg,clear,
-edward_jacob,kelay,parent,3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies this surviving child of Mary Patricia and Edward. Original chart label retained; identity/spelling beyond the chart remains unexpanded. Handwritten Kelay is the child indicated by the chart; nickname spelling remains unresolved.
-edward_jacob,steve,parent,3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies this surviving child of Mary Patricia and Edward. Original chart label retained; identity/spelling beyond the chart remains unexpanded.
-edward_jacob,trish,parent,3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies this surviving child of Mary Patricia and Edward. Original chart label retained; identity/spelling beyond the chart remains unexpanded.
+edward_jacob,kelay,parent,https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en,secondary,Original 2006 obituary corroborates the same children identified by 2026 family funeral notice; civil parentage record still outstanding.
+edward_jacob,steve,parent,https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en,secondary,Original 2006 obituary corroborates the same children identified by 2026 family funeral notice; civil parentage record still outstanding.
+edward_jacob,trish,parent,https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en,secondary,Original 2006 obituary corroborates the same children identified by 2026 family funeral notice; civil parentage record still outstanding.
 kelay,bill_rodgers,partner,3624.jpg,clear,
 kelay,brendan,parent,3624.jpg,clear,
 brendan,paige,partner,3624.jpg,clear,
@@ -254,13 +254,17 @@ michael_daly_coolnaleen,mary_daly_coolnaleen_1895,parent,https://nationalarchive
 mary_murphy_daly,mary_daly_coolnaleen_1895,parent,https://nationalarchives.ie/collections/search-the-census/census-record/#id=5668524&c20_year=1901,tentative,"Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
 michael_daly_coolnaleen,michael_daly_coolnaleen_1900,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-35999,documented,Father explicitly named in original civil birth register.
 mary_murphy_daly,michael_daly_coolnaleen_1900,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-35999,documented,"Mother explicitly named in original civil birth register, formerly Murphy."
-michael_daly_coolnaleen,cornelius_daly_coolnaleen_1907,parent,https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911,documented,"Child recorded in census household of Michael Daly, household head; not independent biological proof."
-mary_murphy_daly,cornelius_daly_coolnaleen_1907,parent,https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911,tentative,"Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
-michael_daly_coolnaleen,bridget_daly_coolnaleen_1909,parent,https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911,documented,"Child recorded in census household of Michael Daly, household head; not independent biological proof."
-mary_murphy_daly,bridget_daly_coolnaleen_1909,parent,https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911,tentative,"Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
+michael_daly_coolnaleen,cornelius_daly_coolnaleen_1907,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-488455,documented,Both parents explicitly named in original civil birth register.
+mary_murphy_daly,cornelius_daly_coolnaleen_1907,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-488455,documented,Both parents explicitly named in original civil birth register.
+michael_daly_coolnaleen,bridget_daly_coolnaleen_1909,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-875720,documented,Both parents explicitly named in original civil birth register.
+mary_murphy_daly,bridget_daly_coolnaleen_1909,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-875720,documented,Both parents explicitly named in original civil birth register.
 mary_pat_egan,kelay,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies this child of Mary Patricia and Edward; chart label retained without adding full name or other living-person details. Handwritten Kelay’s exact nickname spelling remains unresolved.
 mary_pat_egan,phil,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies this child of Mary Patricia and Edward; chart label retained without adding full name or other living-person details.
 mary_pat_egan,steve,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies this child of Mary Patricia and Edward; chart label retained without adding full name or other living-person details.
 mary_pat_egan,trish,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies this child of Mary Patricia and Edward; chart label retained without adding full name or other living-person details.
-edward_jacob,mary_jacob_infant,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary reports daughter Mary died at birth; dates and civil register not obtained.
+edward_jacob,mary_jacob_infant,parent,https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en,secondary,Original 2006 obituary corroborates the same children identified by 2026 family funeral notice; civil parentage record still outstanding.
 mary_pat_egan,mary_jacob_infant,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary reports daughter Mary died at birth; dates and civil register not obtained.
+michael_daly_coolnaleen,johanna_daly_coolnaleen_1903,parent,https://www.irishgenealogy.ie/files/civil/birth_returns/births_1903/01873/1729637.pdf,documented,Both parents explicitly named in original civil birth register.
+mary_murphy_daly,johanna_daly_coolnaleen_1903,parent,https://www.irishgenealogy.ie/files/civil/birth_returns/births_1903/01873/1729637.pdf,documented,Both parents explicitly named in original civil birth register.
+michael_daly_coolnaleen,denis_daly_coolnaleen_1911,parent,https://www.irishgenealogy.ie/files/civil/birth_returns/births_1912/01496/1608533.pdf,documented,Both parents explicitly named in original civil birth register.
+mary_murphy_daly,denis_daly_coolnaleen_1911,parent,https://www.irishgenealogy.ie/files/civil/birth_returns/births_1912/01496/1608533.pdf,documented,Both parents explicitly named in original civil birth register.
