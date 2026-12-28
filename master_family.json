@@ -2276,11 +2276,14 @@
         "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
         "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ber-bj.htm",
         "https://www.interment.net/united-states/pennsylvania/veterans-burials/transcription/731.php?page=1095&sort=za",
-        "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA"
+        "https://1950census.archives.gov/search/?county=Allegheny&name=Bittner&page=2&state=PA",
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19970828&printsec=frontpage&hl=en",
+        "https://www.laniganfuneralhome.com/obituary/Richard-BittnerSr"
       ],
       "notes": [
         "Born 31 October 1924; died 27 August 1997. Calvary Catholic Cemetery transcription records section H, lot 541, space 1. VA-derived cemetery transcription independently agrees with dates and burial. His widow Jean’s obituary identifies him by name as spouse.",
-        "Original 1950 NARA census, ED 2-970, viewer page 10, printed sheet 9, lines 15–17: George G., head, 26; Jean F., wife, 24; George G., son, 1. The OCR surname is Bittnes. The written middle initial F differs from Jean M. in her obituary; no legal-name correction inferred."
+        "Original 1950 NARA census, ED 2-970, viewer page 10, printed sheet 9, lines 15–17: George G., head, 26; Jean F., wife, 24; George G., son, 1. The OCR surname is Bittnes. The written middle initial F differs from Jean M. in her obituary; no legal-name correction inferred.",
+        "George’s own 1997 obituary names Richard Bittner and overlapping siblings; Richard’s 2024 funeral-home obituary reciprocally names George as brother and parents Frank Bittner and Alma Weisser. Strong published-family corroboration for George’s parents, pending original civil or census parentage record."
       ]
     },
     {
@@ -2328,6 +2331,35 @@
       ],
       "notes": [
         "Jean’s obituary identifies a late infant daughter Mary Elizabeth. Pennsylvania official 1961 death index, printed page 170 / PDF page 171, Mary E. Bittner, birth and death both 2 October 1961, Pittsburgh, certificate 089195, mother’s maiden surname indexed FRIEND (variant of Freund; no correction inferred). Cemetery custodian transcription independently records full name Mary Elizabeth Bittner, died 2 October 1961, section 8, row 39, space 28. These records strongly corroborate the identity; cause and circumstances of death unknown. Distinct from paternal Jacob infant."
+      ]
+    },
+    {
+      "id": "frank_j_bittner",
+      "name": "Frank J. Bittner",
+      "birth": "c. 1892",
+      "death": "1966",
+      "sources": [
+        "https://www.laniganfuneralhome.com/obituary/Richard-BittnerSr",
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19970828&printsec=frontpage&hl=en",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1966/D-66%20A-B.pdf#page=184",
+        "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ber-bj.htm"
+      ],
+      "notes": [
+        "Richard H. Bittner’s obituary names his parents Frank Bittner and Alma (Weisser) Bittner and brother George. George G. Sr.’s 1997 obituary reciprocally names Richard and overlapping siblings; the shared parental family is strongly supported by those published obituaries, not yet direct civil proof of George’s parentage. Pennsylvania death index records Frank J. Bittner, age 74, Pittsburgh, 20 February 1966, certificate 011440. Birth year approximate (1891–1892 from age and death date). Cemetery transcription records Frank John Bittner with matching death date."
+      ]
+    },
+    {
+      "id": "alma_c_weisser_bittner",
+      "name": "Alma C. (Weisser) Bittner",
+      "birth": "c. 1895",
+      "death": "1960",
+      "sources": [
+        "https://www.laniganfuneralhome.com/obituary/Richard-BittnerSr",
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19970828&printsec=frontpage&hl=en",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1960/D-60%20A-B.pdf#page=171"
+      ],
+      "notes": [
+        "Richard H. Bittner’s obituary names Alma (Weisser) Bittner as mother and George as brother. George G. Sr.’s 1997 obituary reciprocally names Richard and overlapping siblings; their shared parental family is strongly supported but original birth records for George remain needed. Pennsylvania death index records Alma C. Bittner, age 65, Pittsburgh, 4 December 1960, certificate 109446. Age-derived birth year approximate (1894–1895). A cemetery transcription uses the differing forename Anna; this spelling is not adopted as proof of legal identity."
       ]
     }
   ],
@@ -4539,6 +4571,22 @@
       "source": "https://www.legacy.com/us/obituaries/triblive-pittsburgh-tribune-review/name/jean-bittner-obituary?id=11556300",
       "confidence": "secondary",
       "note": "Reported family relationship: obituary names George Sr. as spouse and this person among children; civil parentage record not yet obtained."
+    },
+    {
+      "from": "frank_j_bittner",
+      "to": "george_g_bittner_sr",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/Richard-BittnerSr",
+      "confidence": "secondary",
+      "note": "Reciprocal sibling identifications in George’s 1997 obituary and Richard’s 2024 obituary strongly support the shared parent family; Richard’s obituary explicitly names this parent. George’s original birth/census record remains needed."
+    },
+    {
+      "from": "alma_c_weisser_bittner",
+      "to": "george_g_bittner_sr",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/Richard-BittnerSr",
+      "confidence": "secondary",
+      "note": "Reciprocal sibling identifications in George’s 1997 obituary and Richard’s 2024 obituary strongly support the shared parent family; Richard’s obituary explicitly names this parent. George’s original birth/census record remains needed."
     }
   ],
   "photo_branches": {
@@ -4962,6 +5010,18 @@
     },
     "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1961/D-61%20A-B.pdf#page=171": {
       "label": "Pennsylvania 1961 death index · Mary E. Bittner, certificate 089195, printed p170 / PDF p171"
+    },
+    "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19970828&printsec=frontpage&hl=en": {
+      "label": "Pittsburgh Post-Gazette · 28 August 1997 · printed B5 (viewer p12), George G. Bittner Sr. obituary"
+    },
+    "https://www.laniganfuneralhome.com/obituary/Richard-BittnerSr": {
+      "label": "Richard H. Bittner Sr. obituary · Patrick T. Lanigan Funeral Home, 2024"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1966/D-66%20A-B.pdf#page=184": {
+      "label": "Pennsylvania 1966 death index · Frank J. Bittner, certificate 011440, PDF p184"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1960/D-60%20A-B.pdf#page=171": {
+      "label": "Pennsylvania 1960 death index · Alma C. Bittner, certificate 109446, PDF p171"
     }
   }
 }
