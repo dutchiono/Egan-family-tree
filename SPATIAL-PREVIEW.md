@@ -1,0 +1,10 @@
+# Optional spatial family explorer (candidate only)
+ 
+Open the 3D explorer from the branch menu or append `?view=spatial`. This is a separate optional view; the horizontal pedigree remains the default and is the clearer place to verify exact family relationships.
+
+- Rotate the graph with a pointer or touch drag; choose Pan to move the camera; pinch or use the plus/minus buttons to zoom. Arrow keys rotate the focused canvas. Reset restores the starting camera. The 2D tree button returns to the same focused family.
+- Ancestors, descendants, immediate family and all branches use the same canonical people and relationships. A person chooser and Records button remain available even when crowded labels are suppressed. Selecting an ancestor highlights recorded parent paths back to the focus person. The two parent-side colors are based on actual recorded parent IDs, not guessed surnames or gender.
+- Multiple recorded parent paths to a shared ancestor are counted without duplicating that person. Tentative parent links are reported separately. Possible identity matches do not become ancestors or connect graph components.
+- Depth is a visual layout device, not a claim about relatedness or certainty. Parent/partner lines and evidence style come only from existing data. Disconnected recorded groups have separate depth lanes.
+- No external scripts, images, analytics, GPU assets, services or requests are introduced. Canvas2D performs actual XYZ perspective projection; WebGPU is not required for this small graph. Rendering is event-driven with no animation loop, inertia or automatic movement. The all-branches 3D view is still dense and is not a substitute for the 2D pedigree.
+- The test suite includes actual graph parity, both recorded parent branches, an entirely synthetic repeated-ancestor case, exclusion of possible identity from ancestry, disconnected components, touch rotation/pinch, keyboard controls, record drawer and 2D fallback. Browser CPU draw timings are controlled software desktop Chromium measurements, not real-phone frame-rate claims.
