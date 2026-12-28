@@ -34,6 +34,8 @@ assert {'michael_daly_coolnaleen_1900','margaret_daly_egan'}<=children('mary_mur
 assert p['mary_murphy_daly']['death']=='1934'
 assert sum(x['type']=='possible_same_person' and {x['from'],x['to']}=={'john_egan_ireland_1874','john_egan'} and x['confidence']=='tentative' for x in r)==1
 assert not children('john_egan_ireland_1874')
+assert p['john_egan']['birth']=='c. 1877?' and p['john_egan_ireland_1874']['birth']=='1874'
+assert any('1874' in n and 'age' in n.lower() for n in p['john_egan']['notes'])
 assert children('mary_pat_egan','secondary')=={'phil','kelay','steve','trish','mary_jacob_infant'}
 assert {'phil','kelay','steve','trish','mary_jacob_infant'}<=children('edward_jacob','secondary')
 assert 'at birth' in p['mary_jacob_infant']['death']

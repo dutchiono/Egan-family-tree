@@ -143,6 +143,10 @@ Additional independent direct-line corroboration: [Pittsburgh Post-Gazette origi
 
 A first-name transcription correction for an existing person is supported by both original family obituaries (2006 and 2026) and family confirmation. No new personal information or claim of birth-certificate verification is added.
 
+## American John Egan’s birth-year discrepancy
+
+The [official Calvary burial record](https://ccapgh.org/burial-record/egan-john-67690/) independently records age 80 on 2 November 1957, interred 5 November 1957, Section R Lot17 Grave5. That age agrees with Pennsylvania state death index certificate 97103 and implies birth circa 1877 (approximately 1876–77), rather than 1874 as the handwritten family chart suggests. Birth date is unrecorded. Displayed year is therefore explicitly approximate; the Irish John born 1 April 1874 is retained separately. [Bridget Kane Egan’s official burial record](https://ccapgh.org/burial-record/egan-bridget-kane-67688/) confirms interment 1 May1931 in the same grave, with birth and death dates blank. Original certificates remain necessary.
+
 ## Next searches
 
 1. Find original birth/baptism records for Michael Daly (c. 1866) and Mary Murphy (c. 1868), using parents named in the 1888 marriage. Seek older parish records for William Egan, John Dee, Patrick Daly and John Murphy by place and family.
