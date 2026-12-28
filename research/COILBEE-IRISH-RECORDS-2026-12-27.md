@@ -124,6 +124,10 @@ Margaret’s mother Mary Daly died 26 December 1934, Coilbee, age68, married wif
 
 The 1851 official Griffith’s Valuation identifies Robert Stack occupying map reference 6B at Ballaghadigue, immediate lessor Mrs Catherine Egan, [record 597796](https://griffiths.librariesireland.ie/record/597796), [printed page 101](https://griffiths.librariesireland.ie/page/121111?record=597796). No Egan or Dee occupier listed at [Kylebwee](https://griffiths.librariesireland.ie/place/598268); landless labourers can be absent from valuation lists. No individual or edge created from this lead. A [local genealogy article](https://langangeorgedotcom2.wordpress.com/?archives-list=1) reports William Egan and Margaret Egan as baptism sponsors of William Connor, born 9 December 1868 to William Connor and Mary Culhane of Ballaghadigue. It may be another William; verify the original Listowel parish register before connecting either sponsor.
 
+## Mary Patricia and Edward’s children
+
+The [family funeral home notice](https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob) reports five children of Mary Patricia and Edward, including daughter Mary who died at birth. It corroborates the four previously chart-labelled surviving children while preserving their original short display labels and privacy. Their maternal links and previously tentative paternal links now carry secondary evidence. Infant Mary is a separate deceased person; neither exact dates nor an original birth/death certificate have been obtained.
+
 ## Next searches
 
 1. Find original birth/baptism records for Michael Daly (c. 1866) and Mary Murphy (c. 1868), using parents named in the 1888 marriage. Seek older parish records for William Egan, John Dee, Patrick Daly and John Murphy by place and family.

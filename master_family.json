@@ -175,7 +175,8 @@
       ],
       "notes": [
         "Same person as abbreviated label on this photo.",
-        "Middle name spelled Philip in spouse’s funeral home notice. 1935–2006 dates retained from family photographs; marriage to Mary Patricia in 1958 is stated by the obituary, certificate not yet found."
+        "Middle name spelled Philip in spouse’s funeral home notice. 1935–2006 dates retained from family photographs; marriage to Mary Patricia in 1958 is stated by the obituary, certificate not yet found.",
+        "Family obituary reports five children of the couple, including daughter Mary who died at birth. Parentage of the four existing chart-labelled surviving children is corroborated by that notice, without expanding living-person information."
       ],
       "aliases": [
         "Ed Jacob",
@@ -1399,7 +1400,8 @@
       ],
       "notes": [
         "Born 14 December 1937 in Listowel; died 21 December 2026 in Pennsylvania, per her funeral home notice. Parents Denis Egan and Margaret Daly; husband Edward Philip Jacob and marriage in 1958 per the same notice. This is secondary evidence; 1937 Irish birth record has not been obtained.",
-        "Four older siblings (John, Ellen, Patrick, Michael Francis) documented in original birth registers; William appears as household child in 1926 census. Patrick died in infancy in 1922. Mary Patricia’s obituary describes her as last surviving sibling; exact sibling total remains unresolved."
+        "Four older siblings (John, Ellen, Patrick, Michael Francis) documented in original birth registers; William appears as household child in 1926 census. Patrick died in infancy in 1922. Mary Patricia’s obituary describes her as last surviving sibling; exact sibling total remains unresolved.",
+        "Family obituary reports five children of the couple, including daughter Mary who died at birth. Parentage of the four existing chart-labelled surviving children is corroborated by that notice, without expanding living-person information."
       ],
       "aliases": [
         "Mary Pat Egan",
@@ -2178,6 +2180,18 @@
       ],
       "notes": [
         "Enumerated in Coolnaleen household: age 2 in the 1911 census. Recorded as child of household head Michael Daly, with Mary Murphy Daly as wife of head. Birth year estimated from recorded age; exact date and subsequent life unverified. Census household relationships do not separately establish biological maternity."
+      ]
+    },
+    {
+      "id": "mary_jacob_infant",
+      "name": "Mary (daughter, died at birth)",
+      "birth": "",
+      "death": "at birth (date unknown)",
+      "sources": [
+        "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob"
+      ],
+      "notes": [
+        "Family obituary reports a daughter Mary who died at birth. Exact dates and civil certificate unverified. She is distinct from her mother, Mary Patricia Egan Jacob."
       ]
     }
   ],
@@ -3522,9 +3536,9 @@
       "from": "edward_jacob",
       "to": "phil",
       "type": "parent",
-      "source": "3624.jpg",
-      "confidence": "tentative",
-      "note": "Header Ed (Mary Pat Egan) seems to indicate Phil’s parent; verify."
+      "source": "3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies this surviving child of Mary Patricia and Edward. Original chart label retained; identity/spelling beyond the chart remains unexpanded."
     },
     {
       "from": "edward_jacob",
@@ -3650,25 +3664,25 @@
       "from": "edward_jacob",
       "to": "kelay",
       "type": "parent",
-      "source": "3624.jpg",
-      "confidence": "tentative",
-      "note": "Handwritten sibling line appears below Ed; confirm."
+      "source": "3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies this surviving child of Mary Patricia and Edward. Original chart label retained; identity/spelling beyond the chart remains unexpanded. Handwritten Kelay is the child indicated by the chart; nickname spelling remains unresolved."
     },
     {
       "from": "edward_jacob",
       "to": "steve",
       "type": "parent",
-      "source": "3624.jpg",
-      "confidence": "tentative",
-      "note": "Handwritten sibling line appears below Ed; confirm."
+      "source": "3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies this surviving child of Mary Patricia and Edward. Original chart label retained; identity/spelling beyond the chart remains unexpanded."
     },
     {
       "from": "edward_jacob",
       "to": "trish",
       "type": "parent",
-      "source": "3624.jpg",
-      "confidence": "tentative",
-      "note": "Handwritten sibling line appears below Ed; confirm."
+      "source": "3624.jpg; https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies this surviving child of Mary Patricia and Edward. Original chart label retained; identity/spelling beyond the chart remains unexpanded."
     },
     {
       "from": "kelay",
@@ -4253,6 +4267,54 @@
       "source": "https://nationalarchives.ie/collections/search-the-census/census-record/#id=1364600&c20_year=1911",
       "confidence": "tentative",
       "note": "Mary wife of head and reported eight children, but exact civil birth registration not yet verified; biological maternity not separately stated."
+    },
+    {
+      "from": "mary_pat_egan",
+      "to": "kelay",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies this child of Mary Patricia and Edward; chart label retained without adding full name or other living-person details. Handwritten Kelay’s exact nickname spelling remains unresolved."
+    },
+    {
+      "from": "mary_pat_egan",
+      "to": "phil",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies this child of Mary Patricia and Edward; chart label retained without adding full name or other living-person details."
+    },
+    {
+      "from": "mary_pat_egan",
+      "to": "steve",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies this child of Mary Patricia and Edward; chart label retained without adding full name or other living-person details."
+    },
+    {
+      "from": "mary_pat_egan",
+      "to": "trish",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary identifies this child of Mary Patricia and Edward; chart label retained without adding full name or other living-person details."
+    },
+    {
+      "from": "edward_jacob",
+      "to": "mary_jacob_infant",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary reports daughter Mary died at birth; dates and civil register not obtained."
+    },
+    {
+      "from": "mary_pat_egan",
+      "to": "mary_jacob_infant",
+      "type": "parent",
+      "source": "https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob",
+      "confidence": "secondary",
+      "note": "Family obituary reports daughter Mary died at birth; dates and civil register not obtained."
     }
   ],
   "photo_branches": {
