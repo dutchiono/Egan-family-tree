@@ -10,9 +10,13 @@ const sort=a=>[...a].sort(),key=r=>[r.from,r.to,r.type,r.confidence].join('|');
    const ctx=await browser.newContext({viewport:{width,height},isMobile:width===390,hasTouch:width===390,deviceScaleFactor:1,offline:true});
    const page=await ctx.newPage(),errors=[];page.on('pageerror',err=>errors.push(String(err)));
    await page.goto(pathToFileURL(path.join(repo,'family_tree.html')).href);
-   assert.equal(await page.locator('#focus-content h1').innerText(),'Egan & connected families');
-   const irish=page.locator('[data-visual-root=john_egan_coilbwee_elder]'),american=page.locator('[data-visual-root=john_egan]');await irish.waitFor();await irish.locator('[data-node-key]').first().waitFor();await irish.locator('.pedigree-viewport').waitFor();await page.waitForFunction(()=>document.querySelector('[data-visual-root=john_egan_coilbwee_elder]').dataset.ready==='true');if(width===390){const v=await irish.locator('.pedigree-viewport').boundingBox(),a=await irish.locator('.pedigree-node[data-person-id=john_egan_coilbwee_elder]').first().boundingBox(),b=await irish.locator('.pedigree-node[data-person-id=ellen_dee_egan]').first().boundingBox();assert(v.y<420&&a.x>=v.x&&b.x+b.width<=v.x+v.width&&a.y+a.height<height);}assert(await irish.locator('.pedigree-node[data-person-id=ellen_dee_egan]').count());assert(await american.locator('.pedigree-node[data-person-id=bridget_kane]').count());
-   await page.locator('[data-visual-root=helen_egan] button').filter({hasText:'Explore branch'}).click();assert.equal(await page.locator('.visual-panel').count(),1);assert(await page.locator('[data-visual-root=helen_egan]').isVisible());await page.getByRole('button',{name:'Family tree',exact:true}).click();assert(await irish.isVisible());
+   const forest=page.locator('[data-visual-root=whole-family]');await forest.waitFor();await page.waitForFunction(()=>document.querySelector('[data-visual-root=whole-family]').dataset.ready==='true');assert.equal(await page.locator('.pedigree-viewport').count(),1);
+   const viewport=await forest.locator('.pedigree-viewport').boundingBox();assert(viewport.y<210&&viewport.height>590,'tree must fill viewport');
+   const exactForest=await forest.locator('.pedigree-node').evaluateAll(nodes=>[...new Set(nodes.map(n=>n.dataset.personId))]);assert.deepEqual(sort(exactForest),sort(D.people.map(p=>p.id)));
+   for(const id of ['edward_jacob','mary_pat_egan','john_egan_coilbwee_elder','ellen_dee_egan','john_egan','bridget_kane','helen_egan','john_oconnor'])assert(await forest.locator('.pedigree-node[data-person-id='+id+']').count());
+   if(width===390){for(const id of ['edward_jacob','mary_pat_egan']){let n=await forest.locator('.pedigree-node[data-person-id='+id+']').first().boundingBox();assert(n.x>=viewport.x&&n.x+n.width<=viewport.x+viewport.width&&n.y>=viewport.y&&n.y+n.height<height)}}
+   const bridgeChildren=await page.evaluate(()=>visualBridge().paths.flatMap(p=>p.meta.edges||[]).filter(e=>e.from==='edward_jacob'||e.from==='mary_pat_egan'));const shared=await page.evaluate(()=>visualBridge().paths.filter(p=>p.meta.type==='parent'&&p.meta.edges?.some(e=>e.from==='edward_jacob')&&p.meta.edges?.some(e=>e.from==='mary_pat_egan')).length);assert.equal(shared,5);
+   for(const child of D.relationships.filter(r=>r.type==='parent'&&r.from==='mary_pat_egan').map(r=>r.to)){assert(bridgeChildren.some(r=>r.from==='edward_jacob'&&r.to===child));assert(bridgeChildren.some(r=>r.from==='mary_pat_egan'&&r.to===child));}
    const validateVisual=async()=>{
     const result=await page.locator('.pedigree-stage').evaluateAll(stages=>stages.map(stage=>{
      let cards=[...stage.querySelectorAll('.pedigree-node')].map(n=>({id:n.dataset.personId,x:parseFloat(n.style.left),y:parseFloat(n.style.top),w:156,h:80})),paths=[...stage.querySelectorAll('svg path')];
@@ -22,7 +26,7 @@ const sort=a=>[...a].sort(),key=r=>[r.from,r.to,r.type,r.confidence].join('|');
      return {crossings,links:paths.map(p=>JSON.parse(p.dataset.meta))}
     }));
     assert(result.every(x=>!x.crossings.length),JSON.stringify(result.flatMap(x=>x.crossings).slice(0,3)));
-    let canonical=new Set(D.relationships.map(key));for(const l of result.flatMap(r=>r.links)){if(l.type==='partner')assert(canonical.has(key(l)));for(const edge of l.edges||[])assert(canonical.has(key({...edge,type:'parent'})))}
+    let canonical=new Set(D.relationships.map(key));for(const l of result.flatMap(r=>r.links)){if(l.type==='partner'||l.type==='possible_same_person')assert(canonical.has(key(l)));for(const edge of l.edges||[])assert(canonical.has(key({...edge,type:'parent'})))}
    };
    const exhaustive=await page.evaluate(()=>{
     let count=0,connections=0,collisions=0;
@@ -38,15 +42,20 @@ const sort=a=>[...a].sort(),key=r=>[r.from,r.to,r.type,r.confidence].join('|');
     return {count,connections,collisions}
    });
    assert.equal(exhaustive.count,D.people.length*2);assert.equal(exhaustive.collisions,0);console.log(width+' visual: '+exhaustive.count+' root/direction models, '+exhaustive.connections+' source-backed parent references, zero card crossings');
-   await validateVisual();let choose=page.getByRole('combobox',{name:'Choose a family branch'});
+   await validateVisual();if(width===390){
+     const session=await ctx.newCDPSession(page),box=await forest.locator('.pedigree-viewport').boundingBox(),x=box.x+box.width*.5,y=box.y+box.height*.5;
+     const before=await forest.locator('.pedigree-viewport').evaluate(v=>v.scrollLeft);
+     await session.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y,id:1}]});await session.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x-85,y,id:1}]});await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});assert((await forest.locator('.pedigree-viewport').evaluate(v=>v.scrollLeft))>before);
+     const oldZoom=await forest.locator('output').innerText();await session.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:x-20,y,id:1},{x:x+20,y,id:2}]});await session.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x-60,y,id:1},{x:x+60,y,id:2}]});await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});assert.notEqual(await forest.locator('output').innerText(),oldZoom);
+   }let choose=page.getByRole('combobox',{name:'Choose a family branch'});
    await choose.selectOption('william_jacob');await validateVisual();assert(await page.locator('.pedigree-node[data-person-id=margaret_jacob]').count());assert(await page.locator('.pedigree-node[data-person-id=jennifer_jacob]').count());assert(!(await page.locator('.pedigree-node[data-person-id=mary_pat_egan]').count()));
    await choose.selectOption('edward_jacob');await validateVisual();assert(await page.locator('.pedigree-node[data-person-id=mary_pat_egan]').count());assert(!(await page.locator('.pedigree-node[data-person-id=jennifer_jacob]').count()));
    await page.getByRole('button',{name:'Ancestors',exact:true}).click();await validateVisual();
-   await page.getByRole('button',{name:'Family tree',exact:true}).click();await irish.locator('button[aria-label="Zoom tree in"]').click();await irish.locator('button', {hasText:'Fit'}).click();await irish.locator('button',{hasText:'Root'}).click();await validateVisual();
+   await page.getByRole('button',{name:'Family tree',exact:true}).click();await forest.locator('button[aria-label="Zoom tree in"]').click();await forest.getByRole('button',{name:'Fit all',exact:true}).click();await forest.getByRole('button',{name:'Root',exact:true}).click();assert.equal(await forest.locator('output').innerText(),width===390?'80%':'100%');await validateVisual();
    await page.getByRole('button',{name:'Family tree',exact:true}).click();
    const search=page.getByRole('textbox',{name:'Find a person'}),ins=page.locator('#inspector');
    await search.fill('Oconnor');assert((await page.locator('#results button').count())>0);assert((await page.locator('#results button').allTextContents()).some(s=>/O’Connor/i.test(s)));await search.press('Escape');await search.fill('');
-   const select=async id=>{await search.fill(P.get(id).name);await page.locator('#results button').filter({has:page.getByText(P.get(id).name,{exact:true})}).first().click();assert.equal(await page.locator('#focus-content h1').innerText(),P.get(id).name)};
+   const select=async id=>{await search.fill(P.get(id).name);await page.locator('#results button').filter({has:page.getByText(P.get(id).name,{exact:true})}).first().click();assert(await page.locator('[data-visual-root='+id+']').isVisible());await page.getByRole('button',{name:'Person view',exact:true}).click();assert.equal(await page.locator('#focus-content h1').innerText(),P.get(id).name)};
    const allRows=()=>page.locator('.relation-row').evaluateAll(rows=>rows.map(r=>({from:r.dataset.from,to:r.dataset.to,type:r.dataset.type,confidence:r.dataset.confidence})));
    await select('jennifer_jacob');
    let rows=await allRows();assert.deepEqual(sort(rows.map(key)),sort(D.relationships.filter(r=>r.from==='jennifer_jacob'||r.to==='jennifer_jacob').map(key)));
@@ -67,7 +76,7 @@ const sort=a=>[...a].sort(),key=r=>[r.from,r.to,r.type,r.confidence].join('|');
    const geometry=await page.locator('.relation-row').evaluateAll(rows=>rows.map(r=>{let [a,link,b]=r.children,rect=x=>x.getBoundingClientRect(),ar=rect(a),br=rect(b),sr=rect(link.querySelector('svg')),rr=rect(r);return {ids:[a.dataset.personId,b.dataset.personId],expected:[r.dataset.from,r.dataset.to],valid:ar.right<=sr.left+1&&sr.right<=br.left+1&&sr.top>=rr.top&&sr.bottom<=rr.bottom&&ar.left>=rr.left&&br.right<=rr.right&&ar.width>=55&&br.width>=55}}));
    assert(geometry.every(g=>g.valid&&g.ids.join('|')===g.expected.join('|')),'Every connector must lie entirely between its named endpoints and within its own row');
    assert(await page.evaluate(()=>document.documentElement.scrollWidth===innerWidth));
-   if(width===390){await page.getByRole('button',{name:'Branches',exact:true}).click();await page.getByRole('button',{name:'Daly / Murphy ancestors Margaret Daly Egan'}).click();assert.equal(await page.locator('#focus-content h1').innerText(),'Margaret Daly Egan');}
+   if(width===390){await page.getByRole('button',{name:'Branches',exact:true}).click();await page.getByRole('button',{name:'Daly / Murphy ancestors Margaret Daly Egan'}).click();assert(await page.locator('[data-visual-root=margaret_daly_egan]').isVisible());}
    assert.deepEqual(errors,[]);
    console.log(width+'x'+height+': '+ids.length+' unique directory entries, '+rows.length+' exact isolated relationship routes, endpoint geometry, Jennifer/Peg/William, Mary/Edward, ancestry, identity exclusion, sources/photo and mobile nav PASS');
    await ctx.close();
