@@ -1,6 +1,6 @@
 # Extended family tree
 
-A sourced, editable first pass at one extended family tree, transcribed from seven photographed sheets. Open [`family_tree.html`](family_tree.html) locally for the full connected tree. All 169 people appear once on one canvas, including the original photo tree and researched Irish historical records. Drag and zoom to explore, use the minimap or branch list to move around, and search to jump directly to a person. Select a person for details, source photos, and ancestor or descendant highlighting. The viewer works offline when the `photos/` folder stays beside it.
+A sourced, editable first pass at one extended family tree, transcribed from seven photographed sheets. Open [`family_tree.html`](family_tree.html) locally for the full connected tree. All 177 people are available in the searchable directory, including the original photo tree and researched Irish historical records. Family view connects named endpoints in individually evidenced relationship rows, with separate ancestor and descendant tracing; use the branch list or search to open a person and their sources. The viewer works offline when the `photos/` folder stays beside it.
 
 ## Contents
 
@@ -13,7 +13,7 @@ A sourced, editable first pass at one extended family tree, transcribed from sev
 - `viewer_template.html` and `build_view.py`: build the standalone visual tree from `master_family.json` (`python3 build_view.py`).
 - `build_tree.py` and `curate.py`: reproduce the original first transcription. Do not rerun these after editing the master JSON; they would overwrite subsequent corrections.
 
-**Status:** 169 people, 219 recorded connections. The original photo transcriptions remain intact; the Irish ancestors and spouse/parent records are now source-linked. Evidence flags distinguish original civil records (`documented`), family obituaries (`secondary`), legible original family-photo transcription (`clear`, not independently verified), and unresolved links (`tentative`). The new candidate identity between Irish and American John Egan is not a proven merge or parent link. Search the Irish record or use the branch list; the viewer draws each person exactly once, including multiple parent and cross-branch connections. See [the Irish research log](research/COILBEE-IRISH-RECORDS-2026-12-27.md) and [review queue](REVIEW.md) for unresolved proof points. No new living-person details are published.
+**Status:** 177 people, 235 recorded connections. The original photo transcriptions remain intact; the Irish ancestors and all ten children of John Egan and Ellen Dee are now linked to original birth registers, with additional Pennsylvania index corroboration. Evidence flags distinguish original civil records (`documented`), family obituaries (`secondary`), legible original family-photo transcription (`clear`, not independently verified), and unresolved links (`tentative`). The new candidate identity between Irish and American John Egan is not a proven merge or parent link. Search the Irish record or use the branch list; the directory lists each person exactly once and the viewer makes both named endpoints of every recorded connection explicit. See [the Irish research log](research/COILBEE-IRISH-RECORDS-2026-12-27.md) and [review queue](REVIEW.md) for unresolved proof points. No new living-person details are published.
 
 ## Editing
 

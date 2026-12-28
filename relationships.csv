@@ -9,10 +9,10 @@ john_egan,nora_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 bridget_kane,cornelius_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 bridget_kane,william_m_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
 bridget_kane,helen_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
-bridget_kane,catherine_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
-bridget_kane,mary_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
+bridget_kane,catherine_egan,parent,https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/1916-E.PDF#page=38,documented,Mother explicitly named in official Pennsylvania birth index; surname spelling Catharine. Photograph corroborates relationship.
+bridget_kane,mary_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,Photographed relationship strongly corroborated by 1909 state index for unnamed EGAN GIRL with mother KANE B. and matching cemetery birth date/lot; full certificate still needed. See sources on Mary.
 bridget_kane,nora_egan,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
-helen_egan,maurice_oconnor,partner,3620.jpg / 3619.jpg / 3618.jpg,clear,
+helen_egan,maurice_oconnor,partner,3620.jpg / 3619.jpg / 3618.jpg,clear,Photographed spouse link strongly corroborated by the two matching cemetery records in the same plot and space; civil marriage record not yet located.
 catherine_egan,theodore_kramer_jacob,partner,3620.jpg / 3619.jpg / 3618.jpg,clear,Marriage noted as 1938.
 mary_egan,thomas_brown,partner,3620.jpg / 3619.jpg / 3618.jpg,clear,
 catherine_egan,edward_jacob,parent,3620.jpg / 3619.jpg / 3618.jpg,clear,
@@ -218,3 +218,19 @@ michael_daly_coolnaleen,mary_murphy_daly,partner,https://www.irishgenealogy.ie/v
 denis_egan_coilbwee,mary_pat_egan,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies father; original birth certificate not yet obtained.
 margaret_daly_egan,mary_pat_egan,parent,https://www.laniganfuneralhome.com/obituary/MaryPatricia-Jacob,secondary,Family obituary identifies mother (Margaret Daly); original birth certificate not yet obtained.
 john_egan_ireland_1874,john_egan,possible_same_person,https://github.com/dutchiono/Egan-family-tree/blob/main/research/COILBEE-IRISH-RECORDS-2026-12-27.md,tentative,The Irish birth and photo chart share name and stated 1874 birth year. Pennsylvania death index 2 Nov 1957 age 80 contradicts an April 1874 birth (age 83). No direct American-to-Irish identity bridge yet. If proven: Catherine and Mary Patricia were first cousins; Edward Philip and Mary Patricia were first cousins once removed. Not a parent or spouse relationship.
+john_egan_coilbwee_elder,patrick_egan_ireland_1869,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-8338295,documented,Father named in original civil birth register.
+ellen_dee_egan,patrick_egan_ireland_1869,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-8338295,documented,"Mother named in original civil birth register, formerly Dee."
+john_egan_coilbwee_elder,mary_egan_ireland_1870,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-7535494,documented,Father named in original civil birth register.
+ellen_dee_egan,mary_egan_ireland_1870,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-7535494,documented,"Mother named in original civil birth register, formerly Dee."
+john_egan_coilbwee_elder,william_egan_ireland_1872,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-10362339,documented,Father named in original civil birth register.
+ellen_dee_egan,william_egan_ireland_1872,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-10362339,documented,"Mother named in original civil birth register, formerly Dee."
+john_egan_coilbwee_elder,catherine_egan_ireland_1876,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-9165531,documented,Father named in original civil birth register.
+ellen_dee_egan,catherine_egan_ireland_1876,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-9165531,documented,"Mother named in original civil birth register, formerly Dee."
+john_egan_coilbwee_elder,ellen_egan_ireland_1878,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-11244210,documented,Father named in original civil birth register.
+ellen_dee_egan,ellen_egan_ireland_1878,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-11244210,documented,"Mother named in original civil birth register, formerly Dee."
+john_egan_coilbwee_elder,jeremiah_egan_ireland_1880,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-10864858,documented,Father named in original civil birth register.
+ellen_dee_egan,jeremiah_egan_ireland_1880,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-10864858,documented,"Mother named in original civil birth register, formerly Dee."
+john_egan_coilbwee_elder,margaret_egan_ireland_1882,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-11543636,documented,Father named in original civil birth register.
+ellen_dee_egan,margaret_egan_ireland_1882,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-11543636,documented,"Mother named in original civil birth register, formerly Dee."
+john_egan_coilbwee_elder,hanora_egan_ireland_1889,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-11795674,documented,Father named in original civil birth register.
+ellen_dee_egan,hanora_egan_ireland_1889,parent,https://www.irishgenealogy.ie/view/?record_id=cibi-11795674,documented,"Mother named in original civil birth register, formerly Dee."
