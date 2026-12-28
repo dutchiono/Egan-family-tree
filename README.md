@@ -19,8 +19,8 @@ A sourced, editable first pass at one extended family tree, transcribed from sev
 
 Use stable person IDs. Update `master_family.json` for a corrected person or relationship, cite a photo or family source, and regenerate CSV/viewer outputs as needed. Do not replace a tentative edge with a documented relationship until an original record confirms it; source-cited obituaries remain secondary evidence. Do not merge people by name/year alone. Some people here are living, including children; use care when sharing excerpts outside this repository.
 
-## Private hosted viewer
+## Hosted viewer
 
-The private, authenticated hosted copy at [familytree.miono.live](https://familytree.miono.live/) is published from a specific verified Git commit. Only the generated viewer and its original source photographs are served. No repository checkout, raw JSON or CSV is served and credentials do not belong in the repository.
+The owner-authorized public, no-login hosted copy at [familytree.miono.live](https://familytree.miono.live/) is published from a specific verified Git commit. Only the generated viewer and its original source photographs are served. The viewer contains family data, including living people. No repository checkout, raw JSON or CSV is served. The server disables caching and asks search engines not to index it; public access is not a privacy boundary.
 
 Run the offline desktop/mobile interaction check with `node tests/viewer.e2e.cjs` using Playwright and Chromium (optionally set `PLAYWRIGHT_MODULE` and `CHROMIUM_BIN` to existing local installations).
