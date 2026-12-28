@@ -2376,11 +2376,13 @@
         "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19970828&printsec=frontpage&hl=en",
         "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1966/D-66%20A-B.pdf#page=184",
         "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ber-bj.htm",
-        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19660221&printsec=frontpage"
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19660221&printsec=frontpage",
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19510129&printsec=frontpage"
       ],
       "notes": [
         "Richard H. Bittner’s obituary names his parents Frank Bittner and Alma (Weisser) Bittner and brother George. George G. Sr.’s 1997 obituary reciprocally names Richard and overlapping siblings; the shared parental family is strongly supported by those published obituaries, not yet direct civil proof of George’s parentage. Pennsylvania death index records Frank J. Bittner, age 74, Pittsburgh, 20 February 1966, certificate 011440. Birth year approximate (1891–1892 from age and death date). Cemetery transcription records Frank John Bittner with matching death date.",
-        "Original Pittsburgh Post-Gazette 21 February 1966 printed p27 death notice names George G as a child of Frank J Bittner, died 20 February 1966. This directly corroborates the previously inferred father–son relationship from reciprocal family obituaries. Original civil birth record for George remains pending."
+        "Original Pittsburgh Post-Gazette 21 February 1966 printed p27 death notice names George G as a child of Frank J Bittner, died 20 February 1966. This directly corroborates the previously inferred father–son relationship from reciprocal family obituaries. Original civil birth record for George remains pending.",
+        "Original 1951 obituary of Regina Huber Bittner, printed p17, identifies her as widow of Adam and mother of Frank J Bittner. This is a strongly supported match with the adult Frank J in the 1966 obituary, but the original birth record is still needed. Maternal relation directly stated in 1951; paternal relation inferred from Regina’s marriage to Adam."
       ]
     },
     {
@@ -2642,6 +2644,35 @@
       "notes": [
         "Original 1880 census ED 118 sheet 3 lines 29–34 names Caroline, wife of Gabriel, age 57, born Baden, both her parents reported born Baden. Their sons Anthony and John are Pennsylvania-born; maiden name, exact birth town, and civil birth date remain unknown.",
         "Diocesan cemetery transcription records Caroline Weisser, Christ Our Redeemer E/134 grave 1, burial year 1891; no confirmed civil death date. Same lot as Gabriel and later John J. Childhood household link to the adult John J remains an evidence-supported inference."
+      ]
+    },
+    {
+      "id": "adam_bittner",
+      "name": "Adam Bittner",
+      "birth": "",
+      "death": "before 1951",
+      "sources": [
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19510129&printsec=frontpage",
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19660221&printsec=frontpage"
+      ],
+      "notes": [
+        "Original Pittsburgh Post-Gazette 29 January 1951 printed p17 obituary identifies Regina Huber Bittner as widow of Adam Bittner and mother of Frank J Bittner. Adam died before Regina’s death on 26 January 1951. His own civil death date, birthplace and parents have not been established.",
+        "The identification of the son Frank J with the adult Frank J named in the 1966 Pittsburgh obituary is a strong name, locality and family-name match; no original birth or marriage certificate confirms the identity bridge. The proposed earlier death in Ohio remains unverified."
+      ]
+    },
+    {
+      "id": "regina_huber_bittner",
+      "name": "Regina (Huber) Bittner",
+      "birth": "",
+      "death": "1951",
+      "sources": [
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19510129&printsec=frontpage",
+        "https://www.interment.net/data/us/pa/allegheny/mt-carmel-cemetery/records-bab-boe.htm",
+        "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19660221&printsec=frontpage"
+      ],
+      "notes": [
+        "Original Pittsburgh Post-Gazette 29 January 1951 printed p17 death notice records Regina Huber, widow of Adam Bittner, died Friday 26 January 1951, mother of Frank J Bittner. Diocesan cemetery transcription lists Regina Bittner, Mount Carmel, interment 30 January 1951. Exact birth date, birthplace and parents remain unestablished.",
+        "The son Frank J in the original notice matches the later Frank J Bittner by Pittsburgh vicinity and name, with the 1966 notice confirming that adult Frank as George G’s father. This is an evidence-supported identity match, pending original civil birth records."
       ]
     }
   ],
@@ -5021,6 +5052,30 @@
       "source": "https://archive.org/details/10thcensus1092unit/page/n496/mode/1up",
       "confidence": "secondary",
       "note": "Original 1880 census directly reports John age17 as son of household head Gabriel, wife Caroline; adult John J identity inferred from PA birthplace, matching skilled trade and E134 family burial cluster. Later age differs about one to two years; original civil birth evidence pending."
+    },
+    {
+      "from": "adam_bittner",
+      "to": "regina_huber_bittner",
+      "type": "partner",
+      "source": "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19510129&printsec=frontpage",
+      "confidence": "documented",
+      "note": "Original 1951 death notice explicitly names Regina as Adam Bittner’s widow; marriage date not established."
+    },
+    {
+      "from": "adam_bittner",
+      "to": "frank_j_bittner",
+      "type": "parent",
+      "source": "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19510129&printsec=frontpage",
+      "confidence": "secondary",
+      "note": "Original 1951 death notice names Regina as widow of Adam Bittner and mother of Frank J Bittner. Later adult Frank’s identity supported by name/locality and 1966 obituary; birth/civil parentage documents pending. The notice explicitly establishes maternal relationship and marriage, while Adam’s paternity is inferred."
+    },
+    {
+      "from": "regina_huber_bittner",
+      "to": "frank_j_bittner",
+      "type": "parent",
+      "source": "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19510129&printsec=frontpage",
+      "confidence": "secondary",
+      "note": "Original 1951 death notice names Regina as widow of Adam Bittner and mother of Frank J Bittner. Later adult Frank’s identity supported by name/locality and 1966 obituary; birth/civil parentage documents pending. The notice explicitly establishes maternal relationship and marriage, while Adam’s paternity is inferred."
     }
   ],
   "photo_branches": {
@@ -5573,6 +5628,12 @@
     },
     "https://archive.org/details/10thcensus1092unit/page/n496/mode/1up": {
       "label": "Original 1880 U.S. census · NARA T9 reel1092, Pittsburgh ED 118, sheet 3, lines 29–34"
+    },
+    "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19510129&printsec=frontpage": {
+      "label": "Pittsburgh Post-Gazette · 29 January 1951, printed p17, Regina Huber Bittner death notice"
+    },
+    "https://www.interment.net/data/us/pa/allegheny/mt-carmel-cemetery/records-bab-boe.htm": {
+      "label": "Mount Carmel Cemetery · diocesan transcription Regina Bittner"
     }
   }
 }
