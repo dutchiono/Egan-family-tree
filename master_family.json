@@ -172,13 +172,17 @@
         "https://www.interment.net/data/us/pa/allegheny/calvary-cemetery/records-ja-jop.htm",
         "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=20061007&printsec=frontpage&hl=en",
         "https://news.google.com/newspapers?nid=gL9scSG3K_gC&dat=19531127&printsec=frontpage&hl=en",
-        "https://ccapgh.org/burial-record/jacob-theodore-k-72375/"
+        "https://ccapgh.org/burial-record/jacob-theodore-k-72375/",
+        "https://archive.org/details/fifteenthcensus00reel1976/page/n617/mode/1up",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19360110&printsec=frontpage&hl=en",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19450205&printsec=frontpage&hl=en"
       ],
       "notes": [
-        "Pennsylvania 1909 birth index, printed p.1628/PDF p.16, records Theodore K Jacobs, mother Kremer J, Pittsburgh, 15 June 1909, certificate 88174. Original certificate needed before assigning either parent; spelling Jacobs and Kremer retained as indexed.",
+        "Pennsylvania 1909 birth index, printed p.1628/PDF p.16, records Theodore K Jacobs, mother Kremer J, Pittsburgh, 15 June 1909, certificate 88174. The original certificate would provide further corroboration; spelling Jacobs and Kremer retained as indexed.",
         "Pennsylvania official 1953 death index printed p.877/PDF p.163 lists Theodore K Jacob, Forest Hills, 25 November 1953, certificate 94508. Calvary diocesan cemetery transcription agrees, with Catherine in same grave R/431/5.",
         "The original Pittsburgh Post-Gazette family obituary of Edward P Jacob, 7 October 2006, B4 (scan page 9 of 30), explicitly names both late parents Theodore and Catherine M Jacob; Edward age 67 at death 5 October 2006. The notice confirms marriage of 48 years and the five children including the infant Mary.",
-        "Original Pittsburgh Post-Gazette Nov27 1953 death notice, p22, names Theodore K Sr and wife Catherine Egan, and identifies Edward P among their children. Official Catholic Cemeteries Association record: died Nov25, buried Nov28 1953 aged44, R431 grave5."
+        "Original Pittsburgh Post-Gazette Nov27 1953 death notice, p22, names Theodore K Sr and wife Catherine Egan, and identifies Edward P among their children. Official Catholic Cemeteries Association record: died Nov25, buried Nov28 1953 aged44, R431 grave5.",
+        "Original 1930 U.S. census, Pittsburgh Ward 13, ED 2-203, block 48, sheet 10-A, lines 22–27: Theodore Jacob, son of household head George M Jacob, age 20, born Pennsylvania, father born Pennsylvania and mother born Ohio. Wife Josephine (59; born Ohio) is recorded in the same household. Both parents’ subsequent original death notices corroborate this couple and Josephine’s maiden name Kremer; the age and birth index match Theodore."
       ],
       "aliases": [
         "Ted Jacob"
@@ -2408,6 +2412,42 @@
       "notes": [
         "The original 11 April 1948 Pittsburgh Press death notice for Edward J. Friend names his late parents Oscar and Veronica Cochran Freund and his sister Jean Bittner. Jean’s 2008 obituary reciprocally names Edward and matching siblings.",
         "Original Pittsburgh Press death notice, 30 December 1942, viewer p24 of 30, first death-notice column: Veronica J. née Cochran, wife of late Oscar R. Freund, died Monday 28 December 1942. Official Pennsylvania death index (printed p660/PDF p134) names Veronica J. Freund, Pittsburgh, same date, certificate 106469. Calvary cemetery transcription lists Veronica Friend, 31 December 1942, B/59/5; this later date aligns with the Thursday funeral and is likely a burial date, not her established death date. Exact birth and wedding dates remain unverified."
+      ]
+    },
+    {
+      "id": "george_m_jacob",
+      "name": "George M. Jacob",
+      "birth": "c. 1870",
+      "death": "1945",
+      "sources": [
+        "https://archive.org/details/fifteenthcensus00reel1976/page/n617/mode/1up",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19450205&printsec=frontpage&hl=en",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1945/D-45%20H-J.pdf#page=179",
+        "https://www.interment.net/data/us/pa/allegheny/stmary_lawren/records-j.htm",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19360110&printsec=frontpage&hl=en"
+      ],
+      "notes": [
+        "Original 1930 U.S. census, ED 2-203, sheet 10-A, lines 22–27: George M Jacob, head, age 60, born Pennsylvania; he reported both parents born Germany. Wife Josephine and son Theodore (20, born Pennsylvania) appear in the same household. Theodore’s age aligns with the Pennsylvania 1909 birth index. George’s birth year is approximate, inferred from census and age at death; his exact birth date and parents’ identities are not established.",
+        "Original Pittsburgh Press 5 February 1945 death notice identifies his late wife Josephine Kremer; state death index records George M Jacob, Pittsburgh, 4 February 1945, certificate 18773. Diocesan cemetery transcription records George M Jacobs, died 4 February 1945, age 74, buried 7 February, St. Mary section O, lot 548, grave 4; surname variant from burial record. The adjacent grave is Josephine’s, corroborating the couple. Do not infer parentage from other nearby graves."
+      ]
+    },
+    {
+      "id": "josephine_t_kremer_jacob",
+      "name": "Josephine T. (Kremer) Jacob",
+      "birth": "c. 1871",
+      "death": "1936",
+      "sources": [
+        "https://archive.org/details/fifteenthcensus00reel1976/page/n617/mode/1up",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19360110&printsec=frontpage&hl=en",
+        "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19450205&printsec=frontpage&hl=en",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1936/D-36%20H-J.pdf#page=84",
+        "https://www.interment.net/data/us/pa/allegheny/stmary_lawren/records-j.htm",
+        "https://digital.library.duq.edu/digital/collection/pc4/id/6829/",
+        "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_089_BirthIndexes/Birth_1909/J.PDF#page=16"
+      ],
+      "notes": [
+        "Original 1930 U.S. census, ED 2-203, sheet 10-A, lines 22–27: Josephine Jacob, wife of George M Jacob, age 59, born Ohio, both parents born Germany. Their household includes Theodore (20, son of head, born Pennsylvania, mother’s birthplace Ohio). The birth index for Theodore K Jacobs, born 15 June 1909 (certificate 88174), records mother Kremer J; the wife’s maiden name is corroborated independently by both original newspaper death notices. Exact birth date and parents’ identities not established; birth year approximate.",
+        "Original Pittsburgh Press 10 January 1936 p39 and Pittsburgh Catholic 16 January 1936 p13 identify Josephine Kremer Jacob, died 8 January 1936; George’s 1945 death notice independently names his late wife Josephine Kremer. The Pennsylvania 1936 state index records the same death. Diocesan cemetery transcription gives Josephine T Jacob, died 8 January 1936, age 64, buried 13 January at St. Mary section O, lot 548, grave 5; adjacent to spouse."
       ]
     }
   ],
@@ -4659,6 +4699,30 @@
       "source": "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19421230&printsec=frontpage&hl=en",
       "confidence": "secondary",
       "note": "Original 30 December 1942 death notice names Veronica J. née Cochran as wife of the late Oscar R. Freund. Marriage attested; wedding date unknown."
+    },
+    {
+      "from": "george_m_jacob",
+      "to": "josephine_t_kremer_jacob",
+      "type": "partner",
+      "source": "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19450205&printsec=frontpage&hl=en",
+      "confidence": "documented",
+      "note": "Original reciprocal death notices name Josephine Kremer as wife of George M Jacob; 1930 census records the same couple."
+    },
+    {
+      "from": "george_m_jacob",
+      "to": "theodore_kramer_jacob",
+      "type": "parent",
+      "source": "https://archive.org/details/fifteenthcensus00reel1976/page/n617/mode/1up",
+      "confidence": "documented",
+      "note": "Original 1930 census, sheet 10-A, lines 22 and 27, records Theodore Jacob, age 20, as son of household head George M Jacob; birth year and birthplace align with state birth index."
+    },
+    {
+      "from": "josephine_t_kremer_jacob",
+      "to": "theodore_kramer_jacob",
+      "type": "parent",
+      "source": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_089_BirthIndexes/Birth_1909/J.PDF#page=16",
+      "confidence": "documented",
+      "note": "1909 state birth index names mother Kremer J; 1930 census, sheet 10-A, lines 23 and 27, records Josephine wife of head and Theodore son of head, with matching mother’s Ohio birthplace. Original death notices confirm Josephine’s maiden name is Kremer."
     }
   ],
   "photo_branches": {
@@ -5118,6 +5182,27 @@
     },
     "https://archive.org/details/fifteenthcensus00reel1976/page/n882/mode/1up": {
       "label": "Original 1930 U.S. census · NARA T626 reel 1976, Pittsburgh Ward 13, ED 2-208, sheet 7-A, stamped p171, lines 35–42 (peer-read primary scan)"
+    },
+    "https://archive.org/details/fifteenthcensus00reel1976/page/n617/mode/1up": {
+      "label": "Original 1930 U.S. census · NARA T626 reel 1976, Pittsburgh Ward 13, ED 2-203, block 48, sheet 10-A, Jacob household · lines 22–27 (independently read by two researchers)"
+    },
+    "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19450205&printsec=frontpage&hl=en": {
+      "label": "Pittsburgh Press · 5 February 1945, printed p18, George M. Jacob death notice"
+    },
+    "https://news.google.com/newspapers?nid=djft3U1LymYC&dat=19360110&printsec=frontpage&hl=en": {
+      "label": "Pittsburgh Press · 10 January 1936, printed p39, Josephine Kremer Jacob death notice"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1945/D-45%20H-J.pdf#page=179": {
+      "label": "Pennsylvania 1945 death index · George M. Jacob, certificate 18773, PDF p179"
+    },
+    "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1936/D-36%20H-J.pdf#page=84": {
+      "label": "Pennsylvania 1936 death index · Josephine Jacob, PDF p84"
+    },
+    "https://www.interment.net/data/us/pa/allegheny/stmary_lawren/records-j.htm": {
+      "label": "St. Mary Catholic Cemetery · diocesan burial record transcription, Jacob family plot O548"
+    },
+    "https://digital.library.duq.edu/digital/collection/pc4/id/6829/": {
+      "label": "Pittsburgh Catholic · 16 January 1936, p13, Josephine Kremer Jacob death notice"
     }
   }
 }
