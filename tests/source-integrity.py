@@ -40,3 +40,12 @@ assert children('mary_pat_egan','secondary')=={'phil','kelay','steve','trish','m
 assert {'phil','kelay','steve','trish','mary_jacob_infant'}<=children('edward_jacob','secondary')
 assert 'at birth' in p['mary_jacob_infant']['death']
 print(f'Source integrity PASS: {len(p)} unique people, {len(r)} unique links; CSV parity, documented births, census/biological uncertainty, unmerged identity.')
+assert 'oscar_r_freund' in children('henry_gs_freund','secondary')
+assert 'oscar_r_freund' in children('mary_carroll_freund','secondary')
+assert 'henry_gs_freund' in children('henry_j_freund','documented')
+assert 'henry_gs_freund' in children('christina_freund','documented')
+assert any('Oscar S' in n for n in p['oscar_r_freund']['notes'])
+assert 'mary_egan' in children('john_egan','documented')
+assert p['clara_i_weisser']['name']=='Clara Isabel Weisser'
+assert p['john_j_weisser']['death']=='1945'
+assert p['adam_bittner']['death']=='before Jan 26, 1951'
