@@ -1892,13 +1892,25 @@
     {
       "id": "patrick_daly_coolnaleen",
       "name": "Patrick Daly",
-      "birth": "",
-      "death": "",
+      "birth": "c. 1832–33",
+      "death": "1908",
       "sources": [
-        "https://www.irishgenealogy.ie/view/?record_id=cima-2444781"
+        "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
+        "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1908/05491/4538060.pdf",
+        "https://www.irishgenealogy.ie/view/?record_id=cide-4975197",
+        "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000882092",
+        "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1866/03513/2292353.pdf",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-23828",
+        "https://www.irishgenealogy.ie/view/?record_id=f67e8588e4-16139",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-22206",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-22583",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-23183"
       ],
       "notes": [
-        "Identified as father of Michael Daly in the 29 January 1888 Listowel marriage register, labourer and living at that date. No exact birth or death date established."
+        "Identified as father of Michael Daly, labourer, in the 29 January 1888 Listowel marriage register. The original 1908 civil death register, entry 274, records Patrick Daly, married labourer, age 76, died 30 April 1908 Coolnaleen; informant Michael Daly, his son and occupier, of Coolnaleen. The death register corroborates the father–son relationship directly.",
+        "1901 original Coolnaleen household 7 lines 1–4 records Patrick, retired labourer, age 68, wife Mary age 65, sons Timothy age 40 and John age 38. Birth year estimated from age in 1901 and 1908; no exact birth record. Adult Michael appears in a separate household in the same townland.",
+        "A Patrick Daly and Mary Hart married in the church of Listowel on 7 February 1857, recorded location Behins. Their sons Timothy and John have baptism records in 1859 and 1860 respectively, with ages approximately consistent with 1901. Their son Michael is directly documented by 1866 civil birth and baptism at Slieve Cahill. The later Coolnaleen household and 1908 death link support this family identity; the census does not itself identify Mary’s maiden name. Exact migration timing and Patrick’s own parents remain unverified.",
+        "Original record images were visually transcribed in the archival research pass; separate re-fetch during curation was unavailable. No independent second image reading is claimed."
       ]
     },
     {
@@ -1916,7 +1928,7 @@
     {
       "id": "michael_daly_coolnaleen",
       "name": "Michael Daly",
-      "birth": "c. 1866",
+      "birth": "1866",
       "death": "",
       "sources": [
         "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
@@ -1930,11 +1942,22 @@
         "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1903/01873/1729637.pdf",
         "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1912/01496/1608533.pdf",
         "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000882088",
-        "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002495368"
+        "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai002495368",
+        "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1908/05491/4538060.pdf",
+        "https://www.irishgenealogy.ie/view/?record_id=cide-4975197",
+        "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000882092",
+        "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1866/03513/2292353.pdf",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-23828",
+        "https://www.irishgenealogy.ie/view/?record_id=f67e8588e4-16139",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-22206",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-22583",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-23183"
       ],
       "notes": [
         "Labourer, resident Coolnaleen, age 22 at marriage 29 January 1888 to Mary Murphy. Father Patrick Daly. Age at marriage implies c. 1865–1866 birth; 1901 and 1911 census ages are consistent to about one year. Father of Margaret Daly per her 1897 birth and 1917 marriage. No exact death date established.",
-        "1901 household 3 lists six children; 1911 household 7 lists four, two overlapping. Eight distinct census names plus Johanna (1903) and Denis (born after 1911) yield ten distinct known names. Six have explicit civil birth parentage; four remain household evidence. Johanna predates the 1911 return of eight born/eight surviving, so do not force reconciliation or infer death."
+        "1901 household 3 lists six children; 1911 household 7 lists four, two overlapping. Eight distinct census names plus Johanna (1903) and Denis (born after 1911) yield ten distinct known names. Six have explicit civil birth parentage; four remain household evidence. Johanna predates the 1911 return of eight born/eight surviving, so do not force reconciliation or infer death.",
+        "The original civil birth register, printed p448 entry 1442, names Michael Daly born 24 September 1866 at Slieve Cahill to Patrick Daly, labourer, and Mary formerly Hart. Listowel church baptism 26 September 1866 names the same parents and locality. These are direct birth-family records. Adult identity is strongly supported by 1888 marriage father Patrick, the 1908 civil death naming Michael as Patrick’s son in Coolnaleen, and the 1901 Patrick/Mary household with Timothy and John matching earlier baptisms. Age 22 in 1888 implies a slightly earlier birth than the 1866 candidate; retain the discrepancy and distinguish the strong adult match from absolute proof.",
+        "Original record images were visually transcribed in the archival research pass; separate re-fetch during curation was unavailable. No independent second image reading is claimed."
       ]
     },
     {
@@ -2752,6 +2775,27 @@
       ],
       "notes": [
         "1900 original census sheet 6B household 113 line 63: identified as mother of Henry G.S. Freund; born October 1834 Pennsylvania, age 65, married 43 years, six children born and five living; parents born Germany. Immigration column conflicts with recorded birthplace and is not treated as established. Maiden name and civil records not yet established."
+      ]
+    },
+    {
+      "id": "mary_hart_daly",
+      "name": "Mary Hart Daly",
+      "birth": "c. 1835–36",
+      "death": "",
+      "sources": [
+        "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1866/03513/2292353.pdf",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-23828",
+        "https://www.irishgenealogy.ie/view/?record_id=f67e8588e4-16139",
+        "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000882092",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-22206",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-22583",
+        "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-23183",
+        "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1908/05491/4538060.pdf"
+      ],
+      "notes": [
+        "Original civil birth entry 1442, 24 September 1866, records Michael Daly’s mother Mary, formerly Hart; church baptism 26 September 1866 corroborates both parents. Listowel church marriage of Patrick Daly and Mary Hart on 7 February 1857, location Behins.",
+        "1901 original Coolnaleen household 7 records Mary, age 65, wife of Patrick Daly, with sons Timothy and John. Earlier baptisms of Timothy and John (1859, 1860) corroborate the household identity, although ages differ modestly. Adult Michael recorded as son of Patrick in 1908 death register and father Patrick in 1888 marriage. This is a strong identity bridge; Mary’s own civil birth, death and parents remain unverified.",
+        "Original record images were visually transcribed in the archival research pass; separate re-fetch during curation was unavailable. No independent second image reading is claimed."
       ]
     }
   ],
@@ -4432,9 +4476,9 @@
       "from": "patrick_daly_coolnaleen",
       "to": "michael_daly_coolnaleen",
       "type": "parent",
-      "source": "https://www.irishgenealogy.ie/view/?record_id=cima-2444781",
+      "source": "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1908/05491/4538060.pdf",
       "confidence": "documented",
-      "note": "Father named in original marriage register."
+      "note": "Original 1908 death register entry 274 names Michael Daly as son and occupier; 1888 marriage independently names father Patrick."
     },
     {
       "from": "john_murphy_coolnaleen",
@@ -5203,6 +5247,22 @@
       "source": "https://archive.org/details/12thcensusofpopu1365unit/page/n202/mode/1up",
       "confidence": "secondary",
       "note": "Both designated father/mother in same household; Christina reports married 43 years. Wedding record not established."
+    },
+    {
+      "from": "mary_hart_daly",
+      "to": "michael_daly_coolnaleen",
+      "type": "parent",
+      "source": "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1866/03513/2292353.pdf",
+      "confidence": "secondary",
+      "note": "1866 original civil birth and baptism name Mary formerly Hart as mother. Adult Michael matched by father-son death/marriage records, same townland and sibling baptism/census corroboration; slight age discrepancy preserved."
+    },
+    {
+      "from": "patrick_daly_coolnaleen",
+      "to": "mary_hart_daly",
+      "type": "partner",
+      "source": "https://www.irishgenealogy.ie/view/?record_id=f67e8588e4-16139",
+      "confidence": "secondary",
+      "note": "1857 Listowel church marriage names Patrick Daly and Mary Hart; civil and church birth records corroborate parental couple, and 1901 Coolnaleen household records Patrick and Mary as spouses. Identity bridge is strongly supported; exact civil marriage not independently recorded."
     }
   ],
   "photo_branches": {
@@ -5794,6 +5854,33 @@
     },
     "https://1950census.archives.gov/search/?ed=77-412&page=1": {
       "label": "1950 U.S. census · ED77-412, viewer p4, sheet 3, lines 20–23"
+    },
+    "https://www.irishgenealogy.ie/files/civil/deaths_returns/deaths_1908/05491/4538060.pdf": {
+      "label": "1908 Patrick Daly civil death · original register entry 274"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=cide-4975197": {
+      "label": "1908 Patrick Daly civil death · GRO 4975197"
+    },
+    "https://nationalarchives.ie/collections/search-the-census/view-pdf/?doc=nai000882092": {
+      "label": "1901 Ireland census · Coolnaleen household 7 original Form A"
+    },
+    "https://www.irishgenealogy.ie/files/civil/birth_returns/births_1866/03513/2292353.pdf": {
+      "label": "1866 Michael Daly civil birth · printed p448, entry 1442"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-23828": {
+      "label": "26 Sep 1866 Listowel church baptism · Michael Daly"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=f67e8588e4-16139": {
+      "label": "7 Feb 1857 Listowel church marriage · Patrick Daly and Mary Hart"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-22206": {
+      "label": "17 Jan 1859 Listowel baptism · Timothy Daly"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-22583": {
+      "label": "20 Oct 1860 Listowel baptism · John Daly"
+    },
+    "https://www.irishgenealogy.ie/view/?record_id=2248ae32b8-23183": {
+      "label": "17 May 1863 Listowel baptism · Patrick Daly"
     }
   }
 }

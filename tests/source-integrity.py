@@ -49,3 +49,7 @@ assert 'mary_egan' in children('john_egan','documented')
 assert p['clara_i_weisser']['name']=='Clara Isabel Weisser'
 assert p['john_j_weisser']['death']=='1945'
 assert p['adam_bittner']['death']=='before Jan 26, 1951'
+assert p['patrick_daly_coolnaleen']['death']=='1908'
+assert 'michael_daly_coolnaleen' in children('patrick_daly_coolnaleen','documented')
+assert 'michael_daly_coolnaleen' in children('mary_hart_daly','secondary')
+assert p['michael_daly_coolnaleen']['birth']=='1866' and any('age' in n.lower() and 'discrepancy' in n for n in p['michael_daly_coolnaleen']['notes'])
