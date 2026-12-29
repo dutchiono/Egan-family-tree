@@ -24,7 +24,7 @@ assert 'william_egan_coilbee_1926' in children('denis_egan_coilbwee','documented
 assert 'william_egan_coilbee_1926' in children('margaret_daly_egan','tentative')
 dalys={'patrick_daly_coolnaleen_1888','john_daly_coolnaleen_1890','timothy_daly_coolnaleen_1893','mary_daly_coolnaleen_1895','cornelius_daly_coolnaleen_1907','bridget_daly_coolnaleen_1909'}
 assert dalys|{'michael_daly_coolnaleen_1900','margaret_daly_egan'}<=children('michael_daly_coolnaleen','documented')
-assert dalys-{'cornelius_daly_coolnaleen_1907','bridget_daly_coolnaleen_1909'}<=children('mary_murphy_daly','tentative')
+assert dalys-{'cornelius_daly_coolnaleen_1907','bridget_daly_coolnaleen_1909','mary_daly_coolnaleen_1895'}<=children('mary_murphy_daly','tentative')
 newly_verified={'cornelius_daly_coolnaleen_1907','bridget_daly_coolnaleen_1909','johanna_daly_coolnaleen_1903','denis_daly_coolnaleen_1911'}
 for pid in ('michael_daly_coolnaleen','mary_murphy_daly'):assert newly_verified<=children(pid,'documented')
 assert p['john_egan_coilbee_1918']['death']=='1936'
@@ -53,3 +53,23 @@ assert p['patrick_daly_coolnaleen']['death']=='1908'
 assert 'michael_daly_coolnaleen' in children('patrick_daly_coolnaleen','documented')
 assert 'michael_daly_coolnaleen' in children('mary_hart_daly','secondary')
 assert p['michael_daly_coolnaleen']['birth']=='1866' and any('age' in n.lower() and 'discrepancy' in n for n in p['michael_daly_coolnaleen']['notes'])
+assert p['mary_murphy_daly']['birth']=='c. 1868'
+assert 'mary_murphy_daly' in children('john_murphy_coolnaleen','documented')
+assert children('mary_mccarthy_coolnaleen','secondary')=={'mary_murphy_daly'}
+assert not children('mary_mccarthy_coolnaleen','documented')
+assert not any(x['type']=='partner' and 'mary_mccarthy_coolnaleen' in (x['from'],x['to']) for x in r)
+assert any('original church image is unavailable' in n.lower() and 'not proof of exact birth date' in n.lower() for n in p['mary_murphy_daly']['notes'])
+assert any('22668' in u for u in p['mary_mccarthy_coolnaleen']['sources'])
+
+assert p['mary_daly_coolnaleen_1895']['birth']=='18 May 1895'
+for pid in ('michael_daly_coolnaleen','mary_murphy_daly'):assert 'mary_daly_coolnaleen_1895' in children(pid,'documented')
+assert any('1834836.pdf' in u for u in p['mary_daly_coolnaleen_1895']['sources'])
+for pid in ('mary_mccarthy_coolnaleen','john_murphy_coolnaleen','mary_murphy_daly'):assert any('2170163.pdf' in u for u in p[pid]['sources'])
+assert any('Charles Murphy' in x['note'] and x['confidence']=='secondary' for x in r if x['from']=='mary_mccarthy_coolnaleen' and x['to']=='mary_murphy_daly')
+for pid in ('henry_gs_freund','mary_carroll_freund','oscar_r_freund'):assert any('soundex1910pa149/page/n28' in u for u in p[pid]['sources'])
+assert 'oscar_r_freund' not in children('henry_gs_freund','documented')
+assert 'oscar_r_freund' not in children('mary_carroll_freund','documented')
+for pid in ('edward_j_cochran','edward_cochran_elder'):assert any('dBFNAAAAMAAJ' in u for u in p[pid]['sources'])
+assert p['john_murphy_coolnaleen']['birth']=='c. 1826'
+assert p['mary_mccarthy_coolnaleen']['death']==''
+for pid in ('john_murphy_coolnaleen','mary_mccarthy_coolnaleen','mary_murphy_daly'):assert any('nai000882087' in u for u in p[pid]['sources'])
